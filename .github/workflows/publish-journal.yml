@@ -29,7 +29,8 @@ jobs:
         if: env.PUBLISHED == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/pages/builds
+        run: |
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/pages/builds
       - name: Notify IndexNow (Bing, ChatGPT search, Copilot)
         if: env.PUBLISHED == '1'
         run: |
