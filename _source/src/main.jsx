@@ -1,0 +1,13 @@
+import '@fontsource-variable/bodoni-moda/opsz.css'
+import '@fontsource-variable/bodoni-moda/opsz-italic.css'
+import '@fontsource/jost/latin-300.css'
+import '@fontsource/jost/latin-400.css'
+import '@fontsource/jost/latin-500.css'
+import '@fontsource/tiro-devanagari-sanskrit/devanagari-400.css'
+import '@fontsource/tiro-devanagari-sanskrit/devanagari-400-italic.css'
+import React from 'react'
+import { createRoot } from 'react-dom/client'
+import { MotionConfig } from 'framer-motion'
+import App from './Home.jsx'
+import './home.css'
+createRoot(document.getElementById('root')).render(<MotionConfig reducedMotion="user"><App /></MotionConfig>)
