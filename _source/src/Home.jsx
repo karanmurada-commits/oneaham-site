@@ -124,7 +124,7 @@ function Hero({ onContact }) {
 
 function About() {
   const how = [
-    ['The conversation', 'Two or three long conversations with the founder. Where you are, what you are looking for, what you are ready for.'],
+    ['The conversation', 'The first step: a confidential chat with the founder on what kind of inner exploration you may be looking for. And sometimes all the wrong reasons are the right ones for taking the inner plunge.'],
     ['The design', 'Every step is built around you: the places, the teachers, the practices and the pace. A jyotishi reads your chart, and it shapes the route.'],
     ['The journey', 'Met at the aircraft door and taken to a private house that becomes your home. Then you stay, long enough for something to happen, with the founder beside you throughout.'],
   ]
@@ -133,10 +133,10 @@ function About() {
       <div className="wrap about-in">
         <div className="about-l">
           <Lines className="h2" lines={['One Aham']} />
-          <Fade delay={0.1}><p className="about-deva"><span lang="sa">अहम्</span> aham, Sanskrit for “I”: the one “I” beneath every role a person plays.</p></Fade>
+          <Fade delay={0.1}><p className="about-deva"><span lang="sa">अहम्</span> Aham in Sanskrit translates into “I am”, referring to the supreme self, and not the small egoistic personality bound by its patterns.</p></Fade>
         </div>
         <div className="about-r">
-          <Fade><p className="lead">Your achievements are part of you. They are not all of you. Sooner or later a different question arrives: not “what have I done?” but “who has been doing it?”</p></Fade>
+          <Fade><p className="lead">In the middle of it all, have you paused and wondered who you are? And what does this all mean?</p></Fade>
           <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was lived are still standing and still in use. One Aham takes a very few people down those paths, privately and step by step, with every condition as close to perfect as this planet allows. We have no doctrine to sell. We create the conditions, and what rises in you is yours.</p></Fade>
         </div>
       </div>
