@@ -22,7 +22,7 @@ h3{font:500 13px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;c
 .tk{background:var(--paper2);padding:26px 30px;margin:36px 0 8px;border-left:2px solid var(--kesar)}
 .tk p{margin:0 0 8px;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--kesar)}
 .tk ul{margin:0;padding-left:18px}.tk li{margin:6px 0}
-.faq dt{font:400 21px/1.35 var(--serif);margin-top:26px}.faq dd{margin:8px 0 0}
+.fig{margin:40px 0}.fig img{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover}.fig.hero{margin:32px 0 8px}.faq dt{font:400 21px/1.35 var(--serif);margin-top:26px}.faq dd{margin:8px 0 0}
 .src{font-size:14px;color:var(--stone)}.src li{margin:4px 0}
 .cta-b{margin:64px 0 0;padding:40px;background:var(--ink);color:var(--paper)}
 .cta-b h2{margin:0 0 10px;color:var(--paper)}

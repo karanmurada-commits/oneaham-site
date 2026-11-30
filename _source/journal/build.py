@@ -5,7 +5,7 @@ import json, os, html, re, datetime
 from articles import ARTICLES as A1
 from articles2 import ARTICLES2
 from articles3 import ARTICLES3
-from premium import P
+from premium import P, IMG, ALT, img_url
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -59,7 +59,7 @@ h3{{font:500 13px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;
 .tk{{background:var(--paper2);padding:26px 30px;margin:36px 0 8px;border-left:2px solid var(--kesar)}}
 .tk p{{margin:0 0 8px;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--kesar)}}
 .tk ul{{margin:0;padding-left:18px}}.tk li{{margin:6px 0}}
-.faq dt{{font:400 21px/1.35 var(--serif);margin-top:26px}}.faq dd{{margin:8px 0 0}}
+.fig{{margin:40px 0}}.fig img{{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover}}.fig.hero{{margin:32px 0 8px}}.faq dt{{font:400 21px/1.35 var(--serif);margin-top:26px}}.faq dd{{margin:8px 0 0}}
 .src{{font-size:14px;color:var(--stone)}}.src li{{margin:4px 0}}
 .cta-b{{margin:64px 0 0;padding:40px;background:var(--ink);color:var(--paper)}}
 .cta-b h2{{margin:0 0 10px;color:var(--paper)}}
@@ -116,7 +116,17 @@ def link_terms(text):
 for a in ARTICLES:
     path = f"journal/{a['slug']}/"
     j = JMAP.get(a['journey'])
-    secs = ''.join(f"<h2>{e(h)}</h2>" + ''.join(f'<p>{e(p)}</p>' for p in ps) for h, ps in a['sections'])
+    _imgs = IMG.get(a['slug'], [])
+    def fig(k, hero=False):
+        return f'<figure class="fig{" hero" if hero else ""}"><img src="{img_url(k)}" alt="{e(ALT[k])}" loading="{"eager" if hero else "lazy"}" decoding="async"></figure>'
+    _rest = list(_imgs[1:]); _slots = {1, 3, 5, 7}
+    _parts = []
+    for _i, (h, ps) in enumerate(a['sections']):
+        _parts.append(f"<h2>{e(h)}</h2>" + ''.join(f'<p>{e(p)}</p>' for p in ps))
+        if _i in _slots and _rest: _parts.append(fig(_rest.pop(0)))
+    _parts += [fig(k) for k in _rest]
+    secs = ''.join(_parts)
+    hero = fig(_imgs[0], True) if _imgs else ''
     # turn "Read our ... guide" sentences into links
     secs = secs.replace('Read our full guide to Arunachala and Ramana Maharshi.', '<a href="/journal/arunachala-ramana-maharshi-guide/">Read our full guide to Arunachala and Ramana Maharshi.</a>')
     secs = secs.replace('Read our guide to Kainchi Dham.', '<a href="/journal/kainchi-dham-steve-jobs-neem-karoli-baba/">Read our guide to Kainchi Dham.</a>')
@@ -131,15 +141,16 @@ for a in ARTICLES:
 <h1>{e(a['title'])}</h1>
 <p class="dek">{e(a['description'])}</p>
 <p class="meta">By Mrinalini Singh, founder of One Aham. Published {datetime.date.fromisoformat(a['date']).strftime('%-d %B %Y')}.</p>
+{hero}
 <section class="tk"><p>In short</p><ul>{''.join(f'<li>{e(t)}</li>' for t in a['takeaways'])}</ul></section>
 {secs}
-<h2>Questions</h2><dl class="faq">{faq}</dl>
+<h2 id="faq">Frequently asked questions</h2><dl class="faq">{faq}</dl>
 {cta()}
 <div class="rel">{jl}<h3>More from the Journal</h3><ul>{rel}</ul><h3>Sources</h3><ol class="src">{src}</ol></div>
 </article></main>"""
     ld = [
         {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['title'], 'description': a['description'], 'datePublished': a['date'], 'dateModified': TODAY,
-         'author': FOUNDER, 'publisher': ORG, 'mainEntityOfPage': f'{SITE}/{path}', 'image': f'{SITE}/og.jpg', 'citation': [u for _, u in a['sources']]},
+         'author': FOUNDER, 'publisher': ORG, 'mainEntityOfPage': f'{SITE}/{path}', 'image': [SITE + img_url(k) for k in IMG.get(a['slug'], [])] or f'{SITE}/og.jpg', 'citation': [u for _, u in a['sources']]},
         {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': ans}} for q, ans in a['faq']]},
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'One Aham', 'item': SITE + '/'},
