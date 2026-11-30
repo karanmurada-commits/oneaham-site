@@ -4,6 +4,8 @@ Run from the repository root: python3 _source/journal/build.py"""
 import json, os, html, re, datetime
 from articles import ARTICLES as A1
 from articles2 import ARTICLES2
+from articles3 import ARTICLES3
+from premium import P
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -12,7 +14,13 @@ DATA = json.load(open(os.path.join(HERE, 'data.json')))
 JOURNEYS = DATA['JOURNEYS']
 CER = {c[0]: c for c in DATA['CEREMONIES']}
 TODAY = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5, minutes=30)).date().isoformat()  # India time
-ALL = A1 + ARTICLES2
+ALL = A1 + ARTICLES2 + ARTICLES3
+for _a in ALL:
+    _p = P.get(_a['slug'])
+    if _p:
+        _a['title'], _a['description'] = _p[0], _p[1]
+        if _p[2]: _a['takeaways'] = [_p[2]] + list(_a['takeaways'])
+        if _p[3]: _a['faq'] = [_p[3]] + list(_a['faq'])
 ARTICLES = sorted([a for a in ALL if a['date'] <= TODAY], key=lambda a: a['date'], reverse=True)
 SCHEDULED = [a for a in ALL if a['date'] > TODAY]
 e = html.escape
