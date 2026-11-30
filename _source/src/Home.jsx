@@ -602,7 +602,7 @@ function Footer() {
     <footer className="ft">
       <div className="wrap ft-in">
         <div className="ft-brand"><span className="brand-w">One Aham</span><p>Private spiritual journeys in India. Twelve journeys a year, by invitation only.</p></div>
-        <nav aria-label="Footer" className="ft-nav">{NAV.map(([id, l]) => <a key={id} href={`#${id}`} onClick={e => go(e, id)}>{l}</a>)}<a href="#invitation" onClick={e => go(e, 'invitation')}>How to be invited</a></nav>
+        <nav aria-label="Footer" className="ft-nav">{NAV.map(([id, l]) => <a key={id} href={`#${id}`} onClick={e => go(e, id)}>{l}</a>)}<a href="#invitation" onClick={e => go(e, 'invitation')}>How to be invited</a><a href="/journal/">Journal</a></nav>
         <p className="ft-deva" lang="sa">अहम्</p>
       </div>
       <div className="wrap ft-base"><span>© {new Date().getFullYear()} One Aham</span><span>No public booking. No guest names, ever.</span></div>
