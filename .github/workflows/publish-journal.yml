@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -23,7 +24,14 @@ jobs:
           if git diff --cached --quiet; then echo "Nothing new today"; exit 0; fi
           git commit -m "Publish scheduled Journal articles"
           git push
+          echo "PUBLISHED=1" >> "$GITHUB_ENV"
+      - name: Rebuild GitHub Pages
+        if: env.PUBLISHED == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/pages/builds
       - name: Notify IndexNow (Bing, ChatGPT search, Copilot)
+        if: env.PUBLISHED == '1'
         run: |
           python3 - <<'PY'
           import re, json, urllib.request
