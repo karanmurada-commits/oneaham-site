@@ -15,6 +15,7 @@ JOURNEYS = DATA['JOURNEYS']
 CER = {c[0]: c for c in DATA['CEREMONIES']}
 TODAY = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5, minutes=30)).date().isoformat()  # India time
 ALL = A1 + ARTICLES2 + ARTICLES3
+import hashlib
 for _a in ALL:
     _p = P.get(_a['slug'])
     if _p:
@@ -72,6 +73,8 @@ footer{{max-width:760px;margin:40px auto 0;padding:30px 22px 60px;font-size:13px
 footer a{{margin-right:18px}}
 @media (max-width:640px){{.hd{{padding:16px 18px}}.brand{{white-space:nowrap;letter-spacing:.28em;font-size:14px}}.hd nav a.cta{{white-space:nowrap;padding:10px 12px;font-size:10.5px;letter-spacing:.12em;margin-left:10px}}.hd nav a:not(.cta){{display:none}}body{{font-size:17px}}.tk{{padding:20px}}.cta-b{{padding:28px}}}}
 """
+CSSV = hashlib.md5(CSS.encode()).hexdigest()[:8]
+
 
 def page(path, title, desc, body, ld, og_type='article'):
     url = f'{SITE}/{path}'
@@ -87,7 +90,7 @@ def page(path, title, desc, body, ld, og_type='article'):
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="One Aham"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/journal.css">
+<link rel="stylesheet" href="/journal.css?v={CSSV}">
 {lds}
 </head><body>
 <header class="hd"><a class="brand" href="/">One Aham</a><nav><a href="/#journeys">Journeys</a><a href="/journal/">Journal</a><a class="cta" href="/#invitation">Request an invitation</a></nav></header>
