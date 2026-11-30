@@ -93,7 +93,23 @@ export const JOURNEYS = [
     ],
   },
   {
-    id: 'pilgrimage', name: 'The Pilgrimage', place: 'India, north to south', deva: 'तीर्थयात्रा', nights: 18, img: 'img/aarti-priest.webp', wide: true,
+    id: 'dhams', name: 'The High Shrines', place: 'Char Dham, Garhwal Himalaya', deva: 'चार धाम', nights: 5, img: 'img/dhams.webp', wide: true, season: true,
+    line: 'Five nights and four shrines at the source of the Ganga: Yamunotri, Gangotri, Kedarnath and Badrinath, by private helicopter, with a spare day kept for the mountain weather.',
+    base: ['Ananda in the Himalayas, and one night in the Harsil valley', 'Your villa at Ananda, with its own pool and butler, is the base: its helipad is five minutes away, so every shrine is a flight, not a ten-day road. One night is spent in the Harsil valley between Yamunotri and Gangotri, in a private lodge taken whole.'],
+    facts: [['Duration', 'Five nights'], ['Base', 'Ananda in the Himalayas; one night in Harsil'], ['Arrive', 'Delhi, then about an hour by private helicopter'], ['Depart', 'Delhi'], ['Season', 'May to June, and mid-September to October, while the shrines are open'], ['Party', 'One to four guests']],
+    rites: ['सङ्कल्प', 'रुद्राभिषेक', 'गङ्गा पूजन', 'दीपदान'],
+    access: ['A full private helicopter charter for the whole journey, never a shared shuttle', 'VIP darshan at Kedarnath and Badrinath, arranged through the temple committee', 'A Rudrabhishek at Kedarnath, booked through the temple committee', 'Mandatory Char Dham registration handled for you before you land', 'A spare day kept for weather, because the mountain decides when helicopters fly'],
+    days: [
+      ['आगमन', 'Arrival', 'The foothills', ['Met at the aircraft door in Delhi. A private helicopter to Ananda, about an hour.', 'The villa, the pool, the valley below.', 'Sankalpa with a priest: you name, privately, what you have come for. Dinner in quiet.'], 'Ananda, private pool villa'],
+      ['यमुना', 'Yamunotri and Gangotri', 'The sources of two rivers', ['Away at first light by helicopter to Kharsali, below Yamunotri, the shrine of the goddess Yamuna. The last stretch on foot, by pony or in a carried chair.', 'On to the Harsil valley, and by car to Gangotri, the temple of the Ganga near her glacier source. A Ganga pujan on the bank.', 'Lamps on the river at dusk. Dinner in the apple valley.'], 'A private lodge in the Harsil valley'],
+      ['केदार', 'Kedarnath', 'Shiva at 3,583 metres', ['By helicopter to Kedarnath, one of the twelve jyotirlingas, under the snow wall of the Kedar peaks. VIP darshan, then a Rudrabhishek in the temple.', 'Time to sit behind the temple, at the samadhi of Adi Shankaracharya.', 'Back to Ananda by evening, weather permitting.'], 'Ananda'],
+      ['बद्री', 'Badrinath', 'Vishnu between two mountains', ['By helicopter to Badrinath on the Alaknanda. VIP darshan at the temple, and the hot springs of Tapt Kund below it.', 'Mana, the last village before Tibet, and the Vyas cave, where the Mahabharata is said to have been dictated.', 'Back to Ananda. Dinner by the fire.'], 'Ananda'],
+      ['मौन', 'Silence', 'The spare day', ['Kept free for the mountain. If a flight was held back by weather, it flies today. If not, a full day of mauna in the villa and the forest.', 'Nothing at all.', 'The closing conversation with the founder, and the Map of where to go next.'], 'Ananda'],
+      ['प्रस्थान', 'Departure', 'Home', ['Yoga at dawn on the terrace. The helicopter to Delhi.', '', ''], ''],
+    ],
+  },
+  {
+    id: 'pilgrimage', name: 'The Pilgrimage', place: 'India, north to south', deva: 'तीर्थयात्रा', nights: 18, img: 'img/aarti-priest.webp', wide: true, full: true,
     line: 'Eighteen nights, the whole of the trail: the river, the city of death, the hill of fire, the sea. Five or six days in each place, never fewer.',
     base: ['Four houses, three moves', 'Ananda in the Himalayas; Taj Nadesar Palace in Kashi, all ten suites; the private estate facing Arunachala; and a house by the sea. Between them, private aircraft. Within each, nothing more than about an hour by car.'],
     facts: [['Duration', 'Eighteen nights'], ['Bases', 'Rishikesh, Kashi, Tiruvannamalai, the coast'], ['Arrive', 'Delhi'], ['Depart', 'Chennai'], ['Season', 'October to March'], ['Party', 'One to four guests']],
@@ -154,6 +170,7 @@ export const STEPS = [
 export const FAQ = [
   ['What is a private spiritual journey in India?', 'A journey built around one guest or a party of up to four, not a group: five nights or more in one of India\'s most sacred places, with living teachers who come to you, private Vedic ceremonies, a house taken whole and the founder beside you throughout. It is not a retreat course or a wellness resort.'],
   ['Do you travel by private jet?', 'Yes. Guests are met at the aircraft door in Delhi or Chennai, and private aircraft and helicopters replace long road journeys between sacred places. Within each place, everything is about an hour away or less.'],
+  ['Can you take me to Char Dham by private helicopter?', 'Yes. The High Shrines is five nights by private helicopter to Yamunotri, Gangotri, Kedarnath and Badrinath, from a villa at Ananda in the Himalayas, with VIP darshan, a Rudrabhishek at Kedarnath and a spare day for the mountain weather. It runs from May to June and mid-September to October, while the shrines are open.'],
   ['Which famous seekers went to these places?', 'Somerset Maugham met Ramana Maharshi at Arunachala in 1938. The Beatles wrote most of the White Album in Rishikesh in 1968. Steve Jobs went to the Kumaon hills in 1974, and Mark Zuckerberg later visited Kainchi Dham on his advice. None of them travelled with us; the places are still there.'],
   ['Who is the founder?', 'Mrinalini Singh. For twenty years she advised businesses while spending every free hour seeking teachers and sacred places in India and around the world. She accompanies every journey personally.'],
   ['Is it safe?', 'Safety is designed in, not added on. A trained close-protection officer is with you whenever you leave the house. Drivers, cooks and staff are our own and vetted. You move by private aircraft, helicopter or car, never public transport. Food is cooked by our own chef, water is filtered, and a physician is on call throughout, with medical evacuation arranged before you land. Crowded dates are avoided and every sacred site is visited at a quiet hour.'],

@@ -153,7 +153,7 @@ function About() {
 
 function JourneyCard({ j, onOpen, i }) {
   return (
-    <Fade as="li" delay={(i % 3) * 0.08} className={`jc ${j.wide ? 'jc-wide' : ''}`}>
+    <Fade as="li" delay={(i % 3) * 0.08} className={`jc ${j.wide ? 'jc-wide' : ''} ${j.full ? 'jc-full' : ''}`}>
       <button type="button" className="jc-btn" onClick={() => onOpen(j.id)}>
         <div className="jc-img">
           <img src={j.img} alt="" loading="lazy" />

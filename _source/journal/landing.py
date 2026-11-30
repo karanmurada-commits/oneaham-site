@@ -56,13 +56,13 @@ A('vip-darshan-kashi-vishwanath', T, 'pilgrimage',
   ('Can a Kashi Vishwanath aarti booking be cancelled?', 'No. According to the temple\'s own FAQ, a booked aarti cannot be cancelled.')],
  ['kv_official', 'kv_faq_pdf', 'tc_kv']),
 
-A('private-helicopter-char-dham', T, 'ganga',
- 'Char Dham by private helicopter: Kedarnath and Badrinath in a day, with VIP darshan and a private base in Rishikesh',
+A('private-helicopter-char-dham', T, 'dhams',
+ 'Char Dham by private helicopter: Kedarnath and Badrinath in a day, with VIP darshan and a private villa above Rishikesh',
  'How to do Char Dham by private helicopter: Yamunotri, Gangotri, Kedarnath and Badrinath from Dehradun, VIP darshan, the season, mandatory registration, and how a private guest travels in comfort and safety.',
  ['Char Dham is the Himalayan pilgrimage to Yamunotri, Gangotri, Kedarnath and Badrinath; by road it takes ten days or more, by helicopter as little as one.',
   'Charters leave from Sahastradhara helipad in Dehradun; Pawan Hans runs a same-day Kedarnath and Badrinath charter with VIP darshan at both temples.',
   'Registration on the official Char Dham portal is mandatory, and the shrines close for winter, so the season runs roughly from late April.',
-  'One Aham pairs the charter with a private riverside house in Rishikesh, close protection and a guide at every helipad.'],
+  'One Aham\'s five-night journey, The High Shrines, pairs a full private charter with a villa at Ananda in the Himalayas, close protection and a guide at every helipad.'],
  [('What is Char Dham by helicopter?', [
    'The Char Dham, four abodes, are Yamunotri, Gangotri, Kedarnath and Badrinath, high in the Garhwal Himalaya. By road the circuit takes ten to twelve days and includes a long trek to Kedarnath. By helicopter, the full circuit takes about six days, and Kedarnath and Badrinath together can be done in a single day.']),
   ('A same-day charter to Kedarnath and Badrinath', [
@@ -71,7 +71,7 @@ A('private-helicopter-char-dham', T, 'ganga',
   ('The season and the rules', [
    'The shrines close for the winter and reopen in spring. In 2026, Yamunotri and Gangotri opened on 19 April, Kedarnath on 22 April and Badrinath on 23 April. Registration on the official Char Dham portal is mandatory for every pilgrim. Mountain weather decides flying, so a private journey always keeps a spare day.']),
   ('The private way', [
-   'A One Aham guest flies a full private charter rather than a shared shuttle, returns each evening to a private riverside house above Rishikesh, and is met at every helipad. A close-protection officer travels with you, and the darshan is arranged for the quietest hour the day allows.'])],
+   'A One Aham guest flies a full private charter rather than a shared shuttle, returns most evenings to a private villa at Ananda in the Himalayas, above Rishikesh, and is met at every helipad. A close-protection officer travels with you, and the darshan is arranged for the quietest hour the day allows.'])],
  [('Can you do Char Dham by private helicopter?', 'Yes. Private charters fly the full Char Dham circuit from Sahastradhara helipad in Dehradun in about six days, and Kedarnath and Badrinath can be done together in one day.'),
   ('Is VIP darshan included with a Char Dham helicopter charter?', 'Pawan Hans\'s same-day Do Dham charter includes VIP darshan at Kedarnath and Badrinath.'),
   ('When is the Char Dham season?', 'The shrines open in spring and close for winter. In 2026 Kedarnath opened on 22 April and Badrinath on 23 April. Registration on the official Char Dham portal is mandatory.')],
