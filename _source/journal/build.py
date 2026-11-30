@@ -2,7 +2,8 @@
 """Generates /journal/, /journeys/, sitemap.xml and llms.txt into the repository root.
 Run from the repository root: python3 _source/journal/build.py"""
 import json, os, html, re, datetime
-from articles import ARTICLES
+from articles import ARTICLES as A1
+from articles2 import ARTICLES2
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -10,10 +11,13 @@ SITE = 'https://oneaham.com'
 DATA = json.load(open(os.path.join(HERE, 'data.json')))
 JOURNEYS = DATA['JOURNEYS']
 CER = {c[0]: c for c in DATA['CEREMONIES']}
-TODAY = datetime.date.today().isoformat()
+TODAY = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5, minutes=30)).date().isoformat()  # India time
+ALL = A1 + ARTICLES2
+ARTICLES = sorted([a for a in ALL if a['date'] <= TODAY], key=lambda a: a['date'], reverse=True)
+SCHEDULED = [a for a in ALL if a['date'] > TODAY]
 e = html.escape
 
-for a in ARTICLES:
+for a in ALL:
     blob = json.dumps(a, ensure_ascii=False)
     assert '—' not in blob, a['slug'] + ' contains an em dash'
 
@@ -111,7 +115,7 @@ for a in ARTICLES:
     secs = secs.replace('Read our guide to Rishikesh.', '<a href="/journal/rishikesh-spiritual-guide-beyond-yoga-retreats/">Read our guide to Rishikesh.</a>')
     faq = ''.join(f'<dt>{e(q)}</dt><dd>{e(ans)}</dd>' for q, ans in a['faq'])
     src = ''.join(f'<li><a href="{e(u)}" rel="nofollow noopener">{e(t)}</a></li>' for t, u in a['sources'])
-    others = [o for o in ARTICLES if o['slug'] != a['slug']][:3]
+    others = ([o for o in ARTICLES if o['slug'] != a['slug'] and o['journey'] == a['journey']] + [o for o in ARTICLES if o['slug'] != a['slug'] and o['journey'] != a['journey']])[:4]
     rel = ''.join(f'<li><a href="/journal/{o["slug"]}/">{e(o["title"])}</a></li>' for o in others)
     jl = f'<p>Related journey: <a href="/journeys/{j["id"]}/">{e(j["name"])}, {e(j["place"])}, {j["nights"]} nights</a></p>' if j else ''
     body = f"""<main><article>
@@ -195,4 +199,4 @@ open(llms_path, 'w').write(base)
 bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'DuckDuckBot']
 robots = ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in bots) + 'User-agent: *\nAllow: /\nDisallow: /_source/\n\nSitemap: https://oneaham.com/sitemap.xml\n'
 open(os.path.join(ROOT, 'robots.txt'), 'w').write(robots)
-print('built', len(ARTICLES), 'articles,', len(JOURNEYS), 'journeys')
+print('built', len(ARTICLES), 'articles live,', len(SCHEDULED), 'scheduled,', len(JOURNEYS), 'journeys; today', TODAY)

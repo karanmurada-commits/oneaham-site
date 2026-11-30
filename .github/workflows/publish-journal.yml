@@ -1,0 +1,34 @@
+name: Publish scheduled Journal articles
+on:
+  schedule:
+    - cron: '35 0 * * *'   # 06:05 India time, daily
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build journal for today
+        run: python3 _source/journal/build.py
+      - name: Commit if anything new
+        run: |
+          git config user.name "One Aham"
+          git config user.email "mrinmrin@gmail.com"
+          git add -A journal journeys sitemap.xml llms.txt robots.txt journal.css
+          if git diff --cached --quiet; then echo "Nothing new today"; exit 0; fi
+          git commit -m "Publish scheduled Journal articles"
+          git push
+      - name: Notify IndexNow (Bing, ChatGPT search, Copilot)
+        run: |
+          python3 - <<'PY'
+          import re, json, urllib.request
+          urls = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml').read())
+          body = json.dumps({"host": "oneaham.com", "key": "4f3c939a03dc4a939d47bd9fa4939805", "keyLocation": "https://oneaham.com/4f3c939a03dc4a939d47bd9fa4939805.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          print(urllib.request.urlopen(req).status)
+          PY
