@@ -137,6 +137,10 @@ ALT = {
 ROOTIMG = {'kainchi','arunachala','rishikesh-aarti','rishikesh-river','monk','aarti-priest','ganga-bath','ganga-dawn','pondicherry','coast','kashi'}
 def img_url(k): return f'/{k}.webp' if k in ROOTIMG else f'/jimg/{k}.webp'
 IMG = {
+ 'private-jet-spiritual-tour-india': ['jet-sunset','jet-cabin-suite','heli-clouds','estate-night'],
+ 'vip-darshan-kashi-vishwanath': ['kashi-temples','ganga-sunrise-boat','kashi-boats'],
+ 'private-helicopter-char-dham': ['heli-alps','himalaya-peak-glow','rishikesh-river'],
+ 'celebrity-spiritual-retreat-india': ['jet-tarmac','kainchi','himalaya-gold'],
  'private-jet-spiritual-journey-india-ultra-luxury': ['heli-snow','jet-cabin-gold','ganga-sunrise-boat','estate-night','jet-sunset'],
  'is-india-safe-for-a-spiritual-journey': ['jet-tarmac','heli-clouds','estate-night'],
  'kainchi-dham-steve-jobs-neem-karoli-baba': ['kainchi','jet-sunset','himalaya-dawn'],

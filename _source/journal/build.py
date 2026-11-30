@@ -5,6 +5,7 @@ import json, os, html, re, datetime
 from articles import ARTICLES as A1
 from articles2 import ARTICLES2
 from articles3 import ARTICLES3
+from landing import L as LANDING
 from premium import P, IMG, ALT, img_url
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -14,7 +15,8 @@ DATA = json.load(open(os.path.join(HERE, 'data.json')))
 JOURNEYS = DATA['JOURNEYS']
 CER = {c[0]: c for c in DATA['CEREMONIES']}
 TODAY = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5, minutes=30)).date().isoformat()  # India time
-ALL = A1 + ARTICLES2 + ARTICLES3
+ALL = A1 + ARTICLES2 + ARTICLES3 + LANDING
+for _a in ALL: _a.setdefault('path', f"journal/{_a['slug']}/")
 import hashlib
 for _a in ALL:
     _p = P.get(_a['slug'])
@@ -117,7 +119,7 @@ def link_terms(text):
 
 # Articles
 for a in ARTICLES:
-    path = f"journal/{a['slug']}/"
+    path = a['path']
     j = JMAP.get(a['journey'])
     _imgs = IMG.get(a['slug'], [])
     def fig(k, hero=False):
@@ -137,7 +139,7 @@ for a in ARTICLES:
     faq = ''.join(f'<dt>{e(q)}</dt><dd>{e(ans)}</dd>' for q, ans in a['faq'])
     src = ''.join(f'<li><a href="{e(u)}" rel="nofollow noopener">{e(t)}</a></li>' for t, u in a['sources'])
     others = ([o for o in ARTICLES if o['slug'] != a['slug'] and o['journey'] == a['journey']] + [o for o in ARTICLES if o['slug'] != a['slug'] and o['journey'] != a['journey']])[:4]
-    rel = ''.join(f'<li><a href="/journal/{o["slug"]}/">{e(o["title"])}</a></li>' for o in others)
+    rel = ''.join(f'<li><a href="/{o["path"]}">{e(o["title"])}</a></li>' for o in others)
     jl = f'<p>Related journey: <a href="/journeys/{j["id"]}/">{e(j["name"])}, {e(j["place"])}, {j["nights"]} nights</a></p>' if j else ''
     body = f"""<main><article>
 <p class="crumbs"><a href="/">One Aham</a> / <a href="/journal/">Journal</a></p>
@@ -163,11 +165,11 @@ for a in ARTICLES:
     page(path, a['title'], a['description'], body, ld)
 
 # Journal index
-items = ''.join(f'<li><a href="/journal/{a["slug"]}/"><h2>{e(a["title"])}</h2><p>{e(a["description"])}</p></a></li>' for a in ARTICLES)
+items = ''.join(f'<li><a href="/{a["path"]}"><h2>{e(a["title"])}</h2><p>{e(a["description"])}</p></a></li>' for a in ARTICLES)
 page('journal/', 'The Journal: guides to India\'s sacred places', 'Guides to India\'s sacred places for the private traveller: Kainchi Dham, Arunachala, Rishikesh, the great ashrams, safety and privacy, by the founder of One Aham.',
      f'<main><p class="crumbs"><a href="/">One Aham</a> / Journal</p><h1>The Journal</h1><p class="dek">Guides to India\'s sacred places, written for the private traveller.</p><ul class="list">{items}</ul>{cta()}</main>',
      [{'@context': 'https://schema.org', '@type': 'Blog', 'name': 'One Aham Journal', 'url': SITE + '/journal/', 'publisher': ORG,
-       'blogPost': [{'@type': 'BlogPosting', 'headline': a['title'], 'url': f'{SITE}/journal/{a["slug"]}/', 'datePublished': a['date']} for a in ARTICLES]}], 'website')
+       'blogPost': [{'@type': 'BlogPosting', 'headline': a['title'], 'url': f'{SITE}/{a["path"]}', 'datePublished': a['date']} for a in ARTICLES]}], 'website')
 
 # Journey pages
 for j in JOURNEYS:
@@ -183,7 +185,7 @@ for j in JOURNEYS:
     acc = ''.join(f'<li>{e(x)}</li>' for x in j['access'])
     priv = ''.join(f'<li><b>{e(k)}:</b> {e(v)}</li>' for k, v in DATA['PRIVACY'])
     arts = [a for a in ARTICLES if a['journey'] == j['id']]
-    rel = ''.join(f'<li><a href="/journal/{a["slug"]}/">{e(a["title"])}</a></li>' for a in arts)
+    rel = ''.join(f'<li><a href="/{a["path"]}">{e(a["title"])}</a></li>' for a in arts)
     title = f"{j['name']}: a private {j['nights']}-night spiritual journey in {j['place']}"
     desc = j['line']
     body = f"""<main><p class="crumbs"><a href="/">One Aham</a> / <a href="/#journeys">Journeys</a></p>
@@ -206,14 +208,14 @@ for j in JOURNEYS:
 open(os.path.join(ROOT, 'journal.css'), 'w').write(CSS)
 
 # sitemap
-urls = [('', '1.0'), ('journal/', '0.8')] + [(f"journeys/{j['id']}/", '0.8') for j in JOURNEYS] + [(f"journal/{a['slug']}/", '0.7') for a in ARTICLES]
+urls = [('', '1.0'), ('journal/', '0.8')] + [(f"journeys/{j['id']}/", '0.8') for j in JOURNEYS] + [(a['path'], '0.9' if not a['path'].startswith('journal/') else '0.7') for a in ARTICLES]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n' for u, p in urls) + '</urlset>\n'
 open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(sm)
 
 # llms.txt: keep the generated head, replace journal and journeys sections
 llms_path = os.path.join(ROOT, 'llms.txt')
 base = open(llms_path).read().split('\n## Journal')[0].rstrip() + '\n'
-base += '\n## Journal\n' + ''.join(f"- [{a['title']}]({SITE}/journal/{a['slug']}/): {a['description']}\n" for a in ARTICLES)
+base += '\n## Journal\n' + ''.join(f"- [{a['title']}]({SITE}/{a['path']}): {a['description']}\n" for a in ARTICLES)
 base += '\n## Journey pages\n' + ''.join(f"- [{j['name']}]({SITE}/journeys/{j['id']}/): {j['line']}\n" for j in JOURNEYS)
 open(llms_path, 'w').write(base)
 

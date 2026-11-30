@@ -20,7 +20,7 @@ jobs:
         run: |
           git config user.name "One Aham"
           git config user.email "mrinmrin@gmail.com"
-          git add -A journal journeys sitemap.xml llms.txt robots.txt journal.css
+          git add -A
           if git diff --cached --quiet; then echo "Nothing new today"; exit 0; fi
           git commit -m "Publish scheduled Journal articles"
           git push

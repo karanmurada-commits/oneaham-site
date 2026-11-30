@@ -3,7 +3,7 @@ from articles2 import A, S
 S['bt_moksha'] = ('Business Today: the moksha economy and luxury spiritual travel', 'https://www.businesstoday.in/')
 S['thr_celeb'] = ('The Hollywood Reporter India: how celebrities travel in India', 'https://www.hollywoodreporterindia.com/')
 S['cnbc_200k'] = ('CNBC: inside a $200,000 luxury trip to India', 'https://www.cnbc.com/')
-S['kv_mangala'] = ('Shri Kashi Vishwanath Temple: aarti and puja bookings', 'https://shrikashivishwanath.org/')
+S['kv_mangala'] = ('Shri Kashi Vishwanath Temple Trust: pooja and darshan bookings', 'https://shrikashivishwanath.org/frontend/home/poojadetail/eVRmNDFsUEk2QUFQNnQ0cVlWWHQ5QT09')
 
 ARTICLES3 = [
 A('private-jet-spiritual-journey-india-ultra-luxury', '2026-11-30', 'pilgrimage',
