@@ -125,8 +125,8 @@ function Hero({ onContact }) {
 function About() {
   const how = [
     ['The conversation', 'The first step: a confidential chat with the founder on what kind of inner exploration you may be looking for. And sometimes all the wrong reasons are the right ones for taking the inner plunge.'],
-    ['The design', 'Every step is built around you: the places, the teachers, the practices and the pace. A jyotishi reads your chart, and it shapes the route.'],
-    ['The journey', 'Met at the aircraft door and taken to a private house that becomes your home. Then you stay, long enough for something to happen, with the founder beside you throughout.'],
+    ['The design', 'The journey is customised for you, depending on your unique needs and interests, so you can experience stillness and inner realisations in the sacred and ancient places of the country.'],
+    ['The journey', 'Each moment of your time in India is prepared and planned for. From the moment you step off the aircraft, every little detail is arranged for you in advance. Your only job is to let go and allow yourself to be immersed in a spirituality of your own making.'],
   ]
   return (
     <section className="about" id="about">
@@ -361,10 +361,12 @@ function Founder() {
         <div className="fd-t">
           <p className="fd-pre">The founder</p>
           <Lines className="h2" lines={['Mrinalini Singh']} />
-          <Fade delay={0.08}><p className="lead">Twenty years of searching, handed to one person at a time.</p></Fade>
+          <Fade delay={0.08}><p className="lead">Twenty years in the corporate world. But she oriented her existence around seeking the divine, and looking for answers that were not in any textbook.</p></Fade>
           <div className="fd-p">
-            <Fade><p>For twenty years Mrinalini advised businesses, sixteen hours a day, and every hour left over went into this. She travelled the world meeting teachers and sitting in places people call holy, looking for her own truth. Most of those places are in no guidebook. Some take no visitors. Some take no money.</p></Fade>
-            <Fade delay={0.06}><p>What she learned is that there are many paths, and the one that works is the one that fits you. This is where she found her calling. In these early years she walks every journey herself, from the aircraft door to the aircraft door, and speaks only when it helps.</p></Fade>
+            <Fade><p>Mrinalini spent two decades at the sharp end of global consulting and start-up advisory, across three continents, in rooms where the stakes were high and the margin for error was small. She built ventures from nothing and was trusted by the people building theirs. By every outside measure, she had arrived.</p></Fade>
+            <Fade delay={0.04}><p>It was never the point. The only question that truly held her was the one no success could answer: what lies beneath all of this? What the yogic sciences teach about superconsciousness. How a person breaks past their own limits. What death really is. So she gave it everything she had. Every spare hour, every ounce of energy, went into finding the means and pathways to explore the inner being and to touch stillness.</p></Fade>
+            <Fade delay={0.06}><p>The search took her to ashrams, teachers and teachings across India and around the world. Some of those places are in no guidebook. Some take no visitors. Some take no money. Along the way she found notes of peace in existence, and a joy that has nothing to do with achievement.</p></Fade>
+            <Fade delay={0.08}><p>One Aham is what she does with it now. She wants others to feel that joy and that peace, to move past what has held them back, to have their own breakthroughs, and to let the rays of superconsciousness come through the cracks. In these early years she walks every journey herself, from the aircraft door to the aircraft door, and speaks only when it helps.</p></Fade>
             <Fade delay={0.12}><blockquote className="fq">“I would rather change one life completely than touch a million lightly.”</blockquote></Fade>
           </div>
         </div>
