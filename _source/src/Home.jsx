@@ -367,7 +367,6 @@ function Founder() {
             <Fade delay={0.04}><p>It was never the point. The only question that truly held her was the one no success could answer: what lies beneath all of this? What the yogic sciences teach about superconsciousness. How a person breaks past their own limits. What death really is. So she gave it everything she had. Every spare hour, every ounce of energy, went into finding the means and pathways to explore the inner being and to touch stillness.</p></Fade>
             <Fade delay={0.06}><p>The search took her to ashrams, teachers and teachings across India and around the world. Some of those places are in no guidebook. Some take no visitors. Some take no money. Along the way she found notes of peace in existence, and a joy that has nothing to do with achievement.</p></Fade>
             <Fade delay={0.08}><p>One Aham is what she does with it now. She wants others to feel that joy and that peace, to move past what has held them back, to have their own breakthroughs, and to let the rays of superconsciousness come through the cracks. In these early years she walks every journey herself, from the aircraft door to the aircraft door, and speaks only when it helps.</p></Fade>
-            <Fade delay={0.12}><blockquote className="fq">“I would rather change one life completely than touch a million lightly.”</blockquote></Fade>
           </div>
         </div>
       </div>
