@@ -111,7 +111,7 @@ function Hero({ onContact }) {
           <Lines as="h1" className="hero-h" inView={false} delay={0.4} lines={['A date with', 'the divine.']} />
         </div>
         <motion.div className="hero-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 1.2, ease }}>
-          <p>You have achieved what you set out to achieve. Now, a spiritual journey made for you alone: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. For one to four guests, by invitation, with the founder beside you throughout.</p>
+          <p>You have built, owned and achieved what most people only imagine. What remains is the one thing that cannot be acquired. A spiritual journey made for you alone: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. One to four guests. By invitation. The founder at your side throughout.</p>
           <div className="hero-ctas">
             <a href="#journeys" className="btn light" onClick={toJ}>Explore the journeys</a>
             <button type="button" className="txt-link light" onClick={onContact}>Request an invitation</button>
@@ -137,8 +137,8 @@ function About() {
         </div>
         <div className="about-r">
           <Fade><p className="lead">In the middle of it all, have you paused and wondered who you are? And what does this all mean?</p></Fade>
-          <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was lived are still standing and still in use. One Aham takes a very few people down those paths, privately and step by step, with every condition as close to perfect as this planet allows. We have no doctrine to sell. We create the conditions, and what rises in you is yours. You have known every luxury the world can sell. This is the one it cannot.</p></Fade>
-          <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is made for crowds. You were never meant to be one of them. You have built a life on the finest of everything, and your inner life deserves the same. One Aham is spirituality in its full depth, shaped around your being. We listen first, closely and in confidence, to what you are seeking. Then we create a pilgrimage that exists for you alone.</p></Fade>
+          <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was answered are still standing, still in use. One Aham opens them to very few people, privately and at your pace, with every condition as close to perfect as this earth allows. No doctrine. No performance. We set the conditions; what rises in you is yours alone. You have known every luxury the world can sell. This is the one it cannot.</p></Fade>
+          <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is made for crowds. You were never meant to be one of them. You have spent a lifetime having the finest of everything made to your measure, and your inner life deserves no less. One Aham is spirituality at its full depth, shaped around your being. We listen first, closely and in confidence. Then we build a pilgrimage that exists for you alone.</p></Fade>
         </div>
       </div>
       <div className="wrap">
@@ -214,7 +214,7 @@ function Privacy() {
   return (
     <section className="priv" id="privacy">
       <div className="wrap">
-        <Title sub="You have done what you had to in life, and the world knows your name. Here it will not. Discretion is not a service we add; it is how every journey is built.">Your privacy</Title>
+        <Title sub="The world knows your name. Here, no one will. Discretion is not a service we add. It is the architecture of every journey.">Your privacy</Title>
         <ul className="priv-l">
           {PRIVACY.map(([k, v], i) => <Fade as="li" key={k} delay={(i % 3) * 0.07}><h3>{k}</h3><p>{v}</p></Fade>)}
         </ul>
@@ -293,7 +293,7 @@ function Approach() {
         <Fade delay={0.1} className="ap-p">
           <p>We are not a retreat, a therapy or a path to enlightenment. We are a catalyst. There is no religion to sell and no list of rules: go to your church, your mosque, your temple. This is about the God you find in your own heart, and the anchor that holds when everything else moves.</p>
           <p>We are mortal. Most people meet that truth at eighty, in a hospital bed. It is better met now, while you are strong, curious and alive.</p>
-          <p>High achievers rarely want to be told what to do, so we lay out the whole table: teachers, traditions, places, practices. You take what speaks to you. Some find a teacher. Everyone finds a direction.</p>
+          <p>You are used to being sold to. We will not do it. We lay out the whole table: teachers, traditions, places, practices, and you choose what speaks to you. Some find a teacher. Everyone leaves with a direction.</p>
         </Fade>
         <Fade delay={0.2}><blockquote className="ap-q"><span lang="sa">तत् त्वम् असि</span><em>Tat tvam asi.</em> You are that.<cite>Chandogya Upanishad</cite></blockquote></Fade>
       </div>
@@ -305,7 +305,7 @@ function ADay() {
   return (
     <section className="aday">
       <div className="wrap">
-        <Title sub="Planned to the minute, felt as unhurried. Every session is offered, never required: if you would rather sleep through the four o’clock walk, the walk waits for you.">A day on a journey</Title>
+        <Title sub="Planned to the minute, lived as if there were no clock. Every session is offered, never required: if you would rather sleep through the four o’clock walk, the walk waits for you.">A day on a journey</Title>
         <ol className="hours">
           {HOURS.map(([t, h, v], i) => (
             <Fade as="li" key={t} delay={i * 0.06}><span className="hr-t">{t}</span><div><h3>{h}</h3><p>{v}</p></div></Fade>
@@ -378,7 +378,7 @@ function Invitation({ onContact }) {
   return (
     <section className="invite" id="invitation">
       <div className="wrap">
-        <Title sub="These are the most sacred places in India, and the teachers are not attractions. So the guest is chosen, not sold to. Twelve journeys a year.">How to be invited</Title>
+        <Title sub="These are India’s most sacred places, and the teachers in them are not for sale. So guests are chosen, not sold to. Twelve journeys a year, and no more.">How to be invited</Title>
         <ol className="steps">
           {STEPS.map(([k, v], i) => (
             <Fade as="li" key={k} delay={i * 0.07}><span className="st-n" lang="sa">{['१', '२', '३', '४'][i]}</span><h3>{k}</h3><p>{v}</p></Fade>
@@ -567,7 +567,7 @@ function Contact({ onClose }) {
         ) : (
           <>
             <h2>Request an invitation</h2>
-            <p>Tell us a little about yourself. Your note goes to the founder alone, is read by her personally, and is never shared. If someone introduced you, mention them.</p>
+            <p>Tell us a little about yourself, or have your office write to us. Your note goes to the founder alone, is read by her personally, and is never shared. If someone introduced you, mention them.</p>
             <form className="ct-f" onSubmit={submit}>
               <label><span>Your name</span><input name="name" required autoComplete="name" /></label>
               <label><span>Email, yours or your office’s</span><input name="email" type="email" required autoComplete="email" /></label>
