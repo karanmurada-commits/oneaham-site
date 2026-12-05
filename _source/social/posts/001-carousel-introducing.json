@@ -1,0 +1,13 @@
+{"type":"carousel","slug":"001-introducing","issue":"001","series":"Introducing One Aham",
+"caption":"A spiritual journey, made for one.\n\nLuxury travel and India's deep spiritual life have always lived apart. One Aham brings them into a single journey, designed around one person: your questions, your sacred places, your teachers, your pace.\n\nNot a tour. Not a retreat. Not a wellness resort.\n\nOne to four guests. Twelve journeys a year. By invitation.\n\nWhat would you ask, if you had a week of silence?\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #pilgrimage #varanasi #himalaya #luxurytravel #privatejourney",
+"slides":[
+ {"layout":"cover","img":"aarti-fire","kicker":"Introducing One Aham","title":"A spiritual journey, *made for one.*"},
+ {"layout":"strike","kicker":"You have done all of it","items":["Flown private.","Stayed where few are let in.","Bought the art.","Met everyone worth meeting."],"title":"Have you met *yourself?*"},
+ {"layout":"image","img":"sadhu","kicker":"The idea","title":"Luxury and India's sacred life have always lived apart. *We bring them together.*","body":"A pilgrimage built around one person: your questions, your places, your teachers, your pace."},
+ {"layout":"stat","dark":true,"kicker":"The first rule","figure":"4","title":"guests, at most, on *any journey.*","body":"Usually one. Often a couple. Never a group."},
+ {"layout":"stat","img":"golden-temple-night","kicker":"The second rule","figure":"12","title":"journeys a year. *By invitation.*","body":"When the year is full, we wait."},
+ {"layout":"list","img":"jet-suite","kicker":"What we arrange","items":["Sacred places, at the quiet hours","Living teachers who receive you","Rites performed for you alone","A house taken whole","A codename. No cameras.","A private jet, whenever you want one"]},
+ {"layout":"manifesto","img":"varanasi-night","items":["Not a tour.","Not a retreat.","Not a wellness resort."],"title":"Something new."},
+ {"layout":"quote","img":"diyas","quote":"Spirituality at its full depth, *shaped around your being.*","by":"The One Aham promise"},
+ {"layout":"cta","img":"jal-mahal"}
+]}

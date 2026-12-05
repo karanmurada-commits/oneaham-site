@@ -1,0 +1,12 @@
+{"type":"carousel","slug":"002-the-new-luxury","issue":"002","series":"The New Luxury",
+"caption":"They have the jets. The islands. The art.\n\nAnd more of them are now spending six figures on something that cannot be owned: silence, a teacher, a 3 am aarti in Kashi.\n\nIndia's luxury hotels are fielding a new kind of request, and charter operators say religious travel is filling their flight logs.\n\nIs it spirituality, or the last luxury? Tell us what you think.\n\nOne Aham. Bespoke spiritual journeys in India. One to four guests. Twelve a year. By invitation.\n\n#OneAham #quietluxury #spiritualjourney #bespoketravel #luxurytravel #india #privatejet #varanasi #rishikesh #kainchidham #pilgrimage",
+"slides":[
+ {"layout":"cover","img":"jet-suite","kicker":"The new luxury","title":"They have the jets. The islands. The art. Now they pay *$100,000* to sit in silence."},
+ {"layout":"text","kicker":"What the concierges are hearing","title":"Not a Michelin table. *Not a helicopter ride.*","body":"India's newest luxury hotels are fielding a different request: an audience with a spiritual master, a private Ganga aarti, a Vedic astrologer, meditation at dawn above the sacred river.","source":"Business Today, August 2026"},
+ {"layout":"stat","img":"jet-tan","kicker":"The flight logs agree","figure":"253,000","title":"charter movements in India *in eleven months.*","body":"Up nearly 20 percent. Operators say religious travel led demand in early 2025.","source":"Mint, 2025"},
+ {"layout":"list","img":"palace-door","kicker":"What six figures arranges","items":["A house taken whole","A codename, and no cameras","A close-protection officer","Teachers who come to you","Rites performed for you alone","A private jet, if you want one"]},
+ {"layout":"image","img":"aarti-lamp","kicker":"What it does not buy","title":"*A shortcut.*","body":"The Mangala aarti in Kashi still begins at 3 am. The walk around Arunachala is still fourteen kilometres. The silence is still yours to sit through."},
+ {"layout":"strike","dark":true,"items":["The yacht.","The island.","The collection."],"title":"The last luxury is *an inner one.*"},
+ {"layout":"quote","dark":true,"quote":"Is it spirituality, or *the last luxury?*","by":"Tell us in the comments","qsize":84},
+ {"layout":"cta","img":"kedarnath"}
+]}

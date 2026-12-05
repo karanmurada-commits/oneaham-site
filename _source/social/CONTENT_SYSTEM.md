@@ -37,8 +37,11 @@ The world's richest people are spending six figures, flying private, to sit in s
 - Reel: 12 to 20 seconds, 1080x1920, one short line per shot, 2 to 3 seconds each, slow push-in, crossfades. Add trending ambient or chant-free cinematic audio in the app at posting. Reels earn reach.
 - Caption: hook line, 2 to 4 short lines of depth, one question for comments, the one-line offer, 8 to 12 hashtags.
 
-## Design language (same as oneaham.com)
-Paper #F4EFE7, ink #15120F, ochre #B4692B. Bodoni Moda headlines (italic for the turn of phrase), Jost light body, wide-tracked small caps for the brand and kickers. Full-bleed photography with a dark gradient, never stickers, emojis, arrows or exclamation marks. Rendered with `render.py`.
+## Design language (editorial edition, Dec 2026)
+Every post reads like a page from a private magazine issue. Paper #F4EFE7, ink #15120F, ochre #B4692B on paper, champagne gold #D6B07A on dark. Bodoni Moda 500 headlines with an italic gold or ochre turn of phrase; Jost light body; wide-tracked small caps for kickers. Each slide carries a hairline frame, "ONE AHAM" and the issue number (N 001) at the top, the series name and slide count at the foot, and fine film grain.
+Layouts in `render.py`: cover, image, text, stat (one giant number), strike (luxuries struck through, then the turn), quote, manifesto, list (roman numerals), cta (the invitation card with the अहम् seal). Reels: the photo pushes in while the text fades in on top.
+Images: never repeat a cover within ten posts. Rotate night aarti, Himalaya and monasteries, palaces and doors, jet cabins, diyas and incense, portraits of sadhus (never guests). Source images live in `_source/social/img` (free-licence Unsplash) plus the site's own photos.
+Brag-worthy test before posting: would someone screenshot slide 1 and send it to a friend with "have you seen this"? If not, sharpen the hook or the image.
 
 ## Rules
 - No em dashes. No AI-sounding phrases, hype, cliches or exclamation marks.
@@ -48,9 +51,10 @@ Paper #F4EFE7, ink #15120F, ochre #B4692B. Bodoni Moda headlines (italic for the
 - No posting without a connected, approved account. Until then, drafts are delivered for review.
 
 ## 30-day calendar (day: format, pillar, working title)
-1 C, 1: They pay $100,000 to sit in silence in India (done: 001)
-2 R, 1: The last luxury (done: 002)
-3 C, 4: Steve Jobs flew to India in 1974 to meet a saint. He arrived too late. What he found instead
+1 C, launch: Introducing One Aham. A spiritual journey, made for one (done: 001)
+2 C, 1: They pay $100,000 to sit in silence in India (done: 002)
+3 R, 1: The last luxury (done: 003)
+4 C, 4: Steve Jobs flew to India in 1974 to meet a saint. He arrived too late (done: 004)
 4 R, 2: Your codename for the week
 5 C, 3: 2.4 million people in six months. How to stand in Kainchi Dham when no one is there
 6 R, 1: Money buys comfort. Not peace. (a founder's quiet admission, no faces)
