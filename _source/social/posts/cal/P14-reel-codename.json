@@ -7,20 +7,20 @@
 "slides": [
 {
 "layout": "cover",
-"video": {
-"src": "px-35168475.mp4",
-"ss": 0
-},
 "kicker": "Discretion",
 "title": "Your journey begins *with a codename.*",
 "secs": 3.0,
-"tin": 0.1
+"tin": 0.1,
+"img": "jet-tan"
 },
 {
 "layout": "image",
-"img": "jet-tan",
 "title": "No guest lists. *No photographs.*",
-"secs": 2.6
+"secs": 2.6,
+"video": {
+"src": "px-35168475.mp4",
+"ss": 0
+}
 },
 {
 "layout": "image",

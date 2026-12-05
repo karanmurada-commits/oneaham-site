@@ -1,11 +1,52 @@
-{"type":"reel","slug":"003-the-last-luxury","issue":"003","series":"The New Luxury",
-"caption":"$100,000. A private jet to the Himalaya. A house taken whole. A codename.\n\nAll of it, to sit in silence.\n\nThe people who can buy anything are coming to India for the one thing they cannot.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation.\n\n#OneAham #quietluxury #spiritualjourney #bespoketravel #privatejet #india #himalaya #ganga #pilgrimage",
-"slides":[
- {"layout":"cover","img":"jet-suite","kicker":"The new luxury","title":"*$100,000.*","secs":2.4,"scale":1.7},
- {"layout":"image","img":"jet-tan","title":"A private jet to the Himalaya.","secs":2.6},
- {"layout":"image","img":"palace-door","title":"A house taken whole.","secs":2.6},
- {"layout":"image","img":"key-monastery","title":"A codename. *No cameras.*","secs":2.6},
- {"layout":"image","img":"peak-sit","title":"All of it, to sit *in silence.*","secs":3.0},
- {"layout":"image","img":"aarti-fire","title":"They can buy anything. They come to India for the one thing *they cannot.*","secs":3.6},
- {"layout":"cta","img":"ganga-diyas","secs":3.4}
-]}
+{
+"type": "reel",
+"slug": "003-the-last-luxury",
+"issue": "003",
+"series": "The New Luxury",
+"caption": "$100,000. A private jet to the Himalaya. A house taken whole. A codename.\n\nAll of it, to sit in silence.\n\nThe people who can buy anything are coming to India for the one thing they cannot.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation.\n\n#OneAham #quietluxury #spiritualjourney #bespoketravel #privatejet #india #himalaya #ganga #pilgrimage",
+"slides": [
+{
+"layout": "cover",
+"img": "jet-cabin-gold",
+"kicker": "The new luxury",
+"title": "*$100,000.*",
+"secs": 2.4,
+"scale": 1.7
+},
+{
+"layout": "image",
+"img": "jet-tan",
+"title": "A private jet to the Himalaya.",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "palace-door",
+"title": "A house taken whole.",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "key-monastery",
+"title": "A codename. *No cameras.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "peak-sit",
+"title": "All of it, to sit *in silence.*",
+"secs": 3.0
+},
+{
+"layout": "image",
+"img": "aarti-fire",
+"title": "They can buy anything. They come to India for the one thing *they cannot.*",
+"secs": 3.6
+},
+{
+"layout": "cta",
+"img": "ganga-diyas",
+"secs": 3.4
+}
+]
+}
