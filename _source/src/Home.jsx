@@ -107,11 +107,11 @@ function Hero({ onContact }) {
       <div className="hero-shade" />
       <motion.div className="hero-in" style={{ opacity: o }}>
         <div className="hero-top">
-          <motion.p className="hero-pre" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 1.2 }}>Bespoke spiritual journeys in India, by private jet</motion.p>
+          <motion.p className="hero-pre" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 1.2 }}>Bespoke spiritual journeys in India</motion.p>
           <Lines as="h1" className="hero-h" inView={false} delay={0.4} lines={['A date with', 'the divine.']} />
         </div>
         <motion.div className="hero-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 1.2, ease }}>
-          <p>A bespoke pilgrimage, designed around you alone. From the door of your private jet to India’s most sacred places: living teachers, ancient rites performed for you, and a silence no fame can buy. For one to four guests, by invitation, with the founder beside you throughout.</p>
+          <p>A pilgrimage tailored entirely to you: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. For one to four guests, by invitation, with the founder beside you throughout.</p>
           <div className="hero-ctas">
             <a href="#journeys" className="btn light" onClick={toJ}>Explore the journeys</a>
             <button type="button" className="txt-link light" onClick={onContact}>Request an invitation</button>
@@ -138,6 +138,7 @@ function About() {
         <div className="about-r">
           <Fade><p className="lead">In the middle of it all, have you paused and wondered who you are? And what does this all mean?</p></Fade>
           <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was lived are still standing and still in use. One Aham takes a very few people down those paths, privately and step by step, with every condition as close to perfect as this planet allows. We have no doctrine to sell. We create the conditions, and what rises in you is yours. You have known every luxury the world can sell. This is the one it cannot.</p></Fade>
+          <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is built for crowds: fixed itineraries, shared buses, the same queue for everyone. For those used to having every detail made for them, there has been nowhere to turn. One Aham is the bespoke alternative. We listen first, closely and in confidence, to what you are seeking and what you need around you. Then we shape a pilgrimage that exists for you alone.</p></Fade>
         </div>
       </div>
       <div className="wrap">
@@ -175,7 +176,7 @@ function Journeys({ onOpen }) {
   return (
     <section className="journeys" id="journeys">
       <div className="wrap">
-        <Title sub="Spirituality is not travelling from place to place. Each journey stays in one sacred place for at least five nights, long enough to go deep. You arrive by private jet and helicopter, a private house taken whole is your base, and everything else is within about an hour. The longer journeys move only once or twice.">The journeys</Title>
+        <Title sub="Spirituality is not travelling from place to place. Each journey stays in one sacred place for at least five nights, long enough to go deep. You arrive privately, by jet or helicopter if you wish, a private house taken whole is your base, and everything else is within about an hour. The longer journeys move only once or twice.">The journeys</Title>
         <ul className="jgrid" ref={track} tabIndex={0} aria-label="Journeys"
           onKeyDown={e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1) }}>
           {JOURNEYS.map((j, i) => <JourneyCard key={j.id} j={j} i={i} onOpen={onOpen} />)}
@@ -602,7 +603,7 @@ function Footer() {
   return (
     <footer className="ft">
       <div className="wrap ft-in">
-        <div className="ft-brand"><span className="brand-w">One Aham</span><p>Bespoke spiritual journeys in India, by private jet. Twelve journeys a year, by invitation only.</p></div>
+        <div className="ft-brand"><span className="brand-w">One Aham</span><p>Bespoke spiritual journeys in India. Twelve journeys a year, by invitation only.</p></div>
         <nav aria-label="Footer" className="ft-nav">{NAV.map(([id, l]) => <a key={id} href={`#${id}`} onClick={e => go(e, id)}>{l}</a>)}<a href="#invitation" onClick={e => go(e, 'invitation')}>How to be invited</a><a href="/journal/">Journal</a></nav>
         <p className="ft-deva" lang="sa">अहम्</p>
       </div>
