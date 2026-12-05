@@ -44,7 +44,7 @@ function Title({ children, sub, className = '' }) {
 }
 
 const NAV = [['journeys', 'Journeys'], ['about', 'One Aham'], ['privacy', 'Privacy'], ['founder', 'Founder'], ['questions', 'Questions']]
-const WA_NUMBER = '' // international format without +, e.g. 919876543210
+const WA_NUMBER = '918700095400'
 
 function Header({ onContact }) {
   const { scrollY } = useScroll()
