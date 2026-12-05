@@ -97,7 +97,7 @@ def page(path, title, desc, body, ld, og_type='article'):
 </head><body>
 <header class="hd"><a class="brand" href="/">One Aham</a><nav><a href="/#journeys">Journeys</a><a href="/journal/">Journal</a><a class="cta" href="/#invitation">Request an invitation</a></nav></header>
 {body}
-<footer><a href="/">One Aham</a><a href="/journal/">Journal</a><a href="/#journeys">Journeys</a><a href="/#questions">Questions</a><p>Private spiritual journeys in India, by invitation only. Founded by Mrinalini Singh.</p></footer>
+<footer><a href="/">One Aham</a><a href="/journal/">Journal</a><a href="/#journeys">Journeys</a><a href="/#questions">Questions</a><p>Bespoke spiritual journeys in India, by invitation only. Founded by Mrinalini Singh.</p></footer>
 </body></html>
 """
     assert '—' not in out, path

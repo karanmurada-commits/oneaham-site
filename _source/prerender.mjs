@@ -1,7 +1,7 @@
 import { JOURNEYS, PLACES, FAQ, CEREMONIES, PRIVACY } from './src/data.js'
 import fs from 'fs'
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-let h = `<div class="pre"><header><p>One Aham</p><h1>A date with the divine. Private spiritual journeys in India.</h1><p>Five nights or more in one of India's most sacred places, with its living teachers, its ancient rites and its silence. For one to four guests, with the founder, Mrinalini Singh, beside you from arrival to departure. Twelve journeys a year, by invitation only. Complete privacy and close protection on every journey.</p></header><main>`
+let h = `<div class="pre"><header><p>One Aham</p><h1>A date with the divine. Bespoke spiritual journeys in India.</h1><p>Five nights or more in one of India's most sacred places, with its living teachers, its ancient rites and its silence. For one to four guests, with the founder, Mrinalini Singh, beside you from arrival to departure. Twelve journeys a year, by invitation only. Complete privacy and close protection on every journey.</p></header><main>`
 h += `<section><h2>The journeys</h2>`
 for (const j of JOURNEYS) {
   h += `<article id="j-${j.id}"><h3>${esc(j.name)}: ${esc(j.place)}, ${j.nights} nights</h3><p>${esc(j.line)}</p><p>Where you stay: ${esc(j.base[0])}. ${esc(j.base[1])}</p><ul>${j.facts.map(([k,v])=>`<li>${esc(k)}: ${esc(v)}</li>`).join('')}</ul>`

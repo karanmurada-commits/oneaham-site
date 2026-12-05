@@ -168,6 +168,7 @@ export const STEPS = [
 ]
 
 export const FAQ = [
+  ['What is a bespoke spiritual journey in India?', 'A pilgrimage designed entirely around one guest, or a couple or family of up to four: your places, your teachers, your practices and your pace, shaped by long confidential conversations with the founder before you fly. One Aham journeys travel by private jet and helicopter, stay in houses taken whole, and include private Vedic ceremonies and complete discretion.'],
   ['What is a private spiritual journey in India?', 'A journey built around one guest or a party of up to four, not a group: five nights or more in one of India\'s most sacred places, with living teachers who come to you, private Vedic ceremonies, a house taken whole and the founder beside you throughout. It is not a retreat course or a wellness resort.'],
   ['Do you travel by private jet?', 'Yes. Guests are met at the aircraft door in Delhi or Chennai, and private aircraft and helicopters replace long road journeys between sacred places. Within each place, everything is about an hour away or less.'],
   ['Can you take me to Char Dham by private helicopter?', 'Yes. The High Shrines is five nights by private helicopter to Yamunotri, Gangotri, Kedarnath and Badrinath, from a villa at Ananda in the Himalayas, with VIP darshan, a Rudrabhishek at Kedarnath and a spare day for the mountain weather. It runs from May to June and mid-September to October, while the shrines are open.'],

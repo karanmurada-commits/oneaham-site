@@ -102,16 +102,16 @@ function Hero({ onContact }) {
   return (
     <section className="hero" ref={ref} id="top">
       <motion.div className="hero-img" style={{ y }}>
-        <motion.img src="img/ganga-dawn.webp" alt="A boat on the Ganga at Varanasi at sunrise, birds rising around it" initial={{ scale: 1.16 }} animate={{ scale: 1.03 }} transition={{ duration: 3.4, ease }} />
+        <motion.img src="img/cover.webp" alt="A stone pavilion on a still lake at sunset, a small boat and birds in the golden light" initial={{ scale: 1.16 }} animate={{ scale: 1.03 }} transition={{ duration: 3.4, ease }} />
       </motion.div>
       <div className="hero-shade" />
       <motion.div className="hero-in" style={{ opacity: o }}>
         <div className="hero-top">
-          <motion.p className="hero-pre" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 1.2 }}>Private spiritual journeys in India, by private jet</motion.p>
+          <motion.p className="hero-pre" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3, duration: 1.2 }}>Bespoke spiritual journeys in India, by private jet</motion.p>
           <Lines as="h1" className="hero-h" inView={false} delay={0.4} lines={['A date with', 'the divine.']} />
         </div>
         <motion.div className="hero-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 1.2, ease }}>
-          <p>From the door of your private jet to India’s most sacred places: living teachers, ancient rites performed for you alone, and a silence no fame can buy. For one to four guests, by invitation, with the founder beside you throughout.</p>
+          <p>A bespoke pilgrimage, designed around you alone. From the door of your private jet to India’s most sacred places: living teachers, ancient rites performed for you, and a silence no fame can buy. For one to four guests, by invitation, with the founder beside you throughout.</p>
           <div className="hero-ctas">
             <a href="#journeys" className="btn light" onClick={toJ}>Explore the journeys</a>
             <button type="button" className="txt-link light" onClick={onContact}>Request an invitation</button>
@@ -602,7 +602,7 @@ function Footer() {
   return (
     <footer className="ft">
       <div className="wrap ft-in">
-        <div className="ft-brand"><span className="brand-w">One Aham</span><p>Private spiritual journeys in India, by private jet. Twelve journeys a year, by invitation only.</p></div>
+        <div className="ft-brand"><span className="brand-w">One Aham</span><p>Bespoke spiritual journeys in India, by private jet. Twelve journeys a year, by invitation only.</p></div>
         <nav aria-label="Footer" className="ft-nav">{NAV.map(([id, l]) => <a key={id} href={`#${id}`} onClick={e => go(e, id)}>{l}</a>)}<a href="#invitation" onClick={e => go(e, 'invitation')}>How to be invited</a><a href="/journal/">Journal</a></nav>
         <p className="ft-deva" lang="sa">अहम्</p>
       </div>
