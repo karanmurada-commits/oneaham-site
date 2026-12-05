@@ -111,7 +111,7 @@ function Hero({ onContact }) {
           <Lines as="h1" className="hero-h" inView={false} delay={0.4} lines={['A date with', 'the divine.']} />
         </div>
         <motion.div className="hero-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 1.2, ease }}>
-          <p>You have built, owned and achieved what most people only imagine. What remains is the one thing that cannot be acquired. A spiritual journey made for you alone: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. One to four guests. By invitation. The founder at your side throughout.</p>
+          <p>You have built it, owned it, achieved it. And still, in the quiet hours, the search returns: for meaning, for stillness, for something no success has given you. That search deserves the same care as everything else in your life. A spiritual journey made for you alone: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. One to four guests, by invitation, with the founder at your side.</p>
           <div className="hero-ctas">
             <a href="#journeys" className="btn light" onClick={toJ}>Explore the journeys</a>
             <button type="button" className="txt-link light" onClick={onContact}>Request an invitation</button>
