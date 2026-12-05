@@ -43,7 +43,8 @@ function Title({ children, sub, className = '' }) {
   )
 }
 
-const NAV = [['journeys', 'Journeys'], ['places', 'Places'], ['ceremonies', 'Ceremonies'], ['approach', 'Approach'], ['founder', 'Founder'], ['questions', 'Questions']]
+const NAV = [['journeys', 'Journeys'], ['about', 'One Aham'], ['privacy', 'Privacy'], ['founder', 'Founder'], ['questions', 'Questions']]
+const WA_NUMBER = '' // international format without +, e.g. 919876543210
 
 function Header({ onContact }) {
   const { scrollY } = useScroll()
@@ -137,7 +138,6 @@ function About() {
         </div>
         <div className="about-r">
           <Fade><p className="lead">In the middle of it all, have you paused and wondered who you are? And what does this all mean?</p></Fade>
-          <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was answered are still standing, still in use. One Aham opens them to very few people, privately and at your pace, with every condition as close to perfect as this earth allows. No doctrine. No performance. We set the conditions; what rises in you is yours alone. You have known every luxury the world can sell. This is the one it cannot.</p></Fade>
           <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is made for crowds. You were never meant to be one of them. You have spent a lifetime having the finest of everything made to your measure, and your inner life deserves no less. One Aham is spirituality at its full depth, shaped around your being. We listen first, closely and in confidence. Then we build a pilgrimage that exists for you alone.</p></Fade>
         </div>
       </div>
@@ -159,12 +159,12 @@ function JourneyCard({ j, onOpen, i }) {
         <div className="jc-img">
           <img src={j.img} alt="" loading="lazy" />
           <span className="jc-tag">{j.nights} nights{j.season ? ' · Seasonal' : ''}</span>
-        </div>
-        <div className="jc-body">
-          <p className="jc-place">{j.place} <span lang="sa">{j.deva}</span></p>
-          <h3>{j.name}</h3>
-          <p className="jc-line">{j.line}</p>
-          <span className="jc-more">View the journey<svg viewBox="0 0 24 10" width="22" height="10" aria-hidden="true"><path d="M0 5h22M18 1l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1" /></svg></span>
+          <div className="jc-ov">
+            <p className="jc-place">{j.place} <span lang="sa">{j.deva}</span></p>
+            <h3>{j.name}</h3>
+            <p className="jc-line">{j.line}</p>
+            <span className="jc-more">View the journey<svg viewBox="0 0 24 10" width="22" height="10" aria-hidden="true"><path d="M0 5h22M18 1l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1" /></svg></span>
+          </div>
         </div>
       </button>
     </Fade>
@@ -176,15 +176,11 @@ function Journeys({ onOpen }) {
   return (
     <section className="journeys" id="journeys">
       <div className="wrap">
-        <Title sub="Spirituality is not travelling from place to place. Each journey stays in one sacred place for at least five nights, long enough to go deep. You arrive privately, by jet or helicopter if you wish, a private house taken whole is your base, and everything else is within about an hour. The longer journeys move only once or twice.">The journeys</Title>
+        <Title sub="Five nights or more in one sacred place, long enough to go deep. You arrive privately, a house is taken whole, and everything else comes to you.">The journeys</Title>
         <ul className="jgrid" ref={track} tabIndex={0} aria-label="Journeys"
           onKeyDown={e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1) }}>
           {JOURNEYS.map((j, i) => <JourneyCard key={j.id} j={j} i={i} onOpen={onOpen} />)}
         </ul>
-        <div className="car-nav">
-          <button type="button" onClick={() => step(-1)} aria-label="Previous journey"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="1.2" /></svg></button>
-          <button type="button" onClick={() => step(1)} aria-label="Next journey"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="1.2" /></svg></button>
-        </div>
       </div>
     </section>
   )
@@ -395,12 +391,13 @@ function Invitation({ onContact }) {
 
 function Questions() {
   const [open, setOpen] = useState(0)
+  const [all, setAll] = useState(false)
   return (
     <section className="qs" id="questions">
       <div className="wrap qs-in">
         <Lines className="h2" lines={['Questions']} />
         <ul className="faq">
-          {FAQ.map(([q, a], i) => (
+          {(all ? FAQ : FAQ.slice(0, 6)).map(([q, a], i) => (
             <li key={q}>
               <button type="button" aria-expanded={open === i} onClick={() => setOpen(open === i ? -1 : i)}>
                 <span>{q}</span><motion.span className="fx" aria-hidden="true" animate={{ rotate: open === i ? 45 : 0 }} transition={{ duration: 0.4, ease }}>+</motion.span>
@@ -413,6 +410,7 @@ function Questions() {
             </li>
           ))}
         </ul>
+        {!all && FAQ.length > 6 && <button type="button" className="faq-all" onClick={() => setAll(true)}>All questions</button>}
       </div>
     </section>
   )
@@ -641,15 +639,9 @@ export default function App() {
       <Header onContact={c} />
       <main>
         <Hero onContact={c} />
-        <About />
         <Journeys onOpen={openJ} />
-        <Mantra />
-        <Places />
+        <About />
         <Before />
-        <Approach />
-        <Ceremonies />
-        <ADay />
-        <Included />
         <Privacy />
         <Founder />
         <Invitation onContact={c} />
@@ -659,6 +651,7 @@ export default function App() {
       <Footer />
       <AnimatePresence>{j && <Itinerary key={j.id} j={j} onClose={closeJ} onContact={c} />}</AnimatePresence>
       <AnimatePresence>{contact && <Contact onClose={() => setContact(false)} />}</AnimatePresence>
+      {WA_NUMBER && <a className="wa" href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Hello, I would like to know more about One Aham.')}`} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.3 14.3 0 0 0 5.5 4.8c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg><span>Chat with us</span></a>}
     </LenisCtx.Provider>
   )
 }

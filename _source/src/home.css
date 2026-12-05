@@ -457,3 +457,27 @@ button{font:inherit;color:inherit}
 .ct-err{color:#8a2a1a;font-size:14px;margin:0}
 .ct-done p{margin:18px 0 30px;color:var(--ink2)}
 @media (max-width:640px){.ct-row{grid-template-columns:1fr 90px}}
+
+/* journey cards: text over image */
+.jc-img{aspect-ratio:4/5}
+.jc-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,11,8,0) 35%,rgba(15,11,8,.55) 62%,rgba(15,11,8,.9) 100%);pointer-events:none}
+.jc-ov{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 28px 30px;color:var(--paper)}
+.jc-ov .jc-place{color:rgba(244,239,231,.78)}
+.jc-ov .jc-place span{color:#E2B27E}
+.jc-ov h3{color:var(--paper);font-size:clamp(28px,2.4vw,38px)}
+.jc-ov .jc-line{color:rgba(244,239,231,.86);font-size:15px;line-height:1.55;max-width:520px}
+.jc-ov .jc-more{border-color:rgba(244,239,231,.7);color:var(--paper)}
+.jc-tag{z-index:2}
+.faq-all{all:unset;cursor:pointer;margin-top:28px;display:inline-block;font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:#15120F;color:#F4EFE7;padding:12px 18px 12px 14px;border-radius:999px;font:500 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);border:1px solid rgba(244,239,231,.18)}
+.wa svg{color:#E2B27E}
+@media (max-width:900px){
+  .journeys .wrap{padding-right:var(--pad)}
+  .jgrid{display:flex;flex-direction:column;gap:14px;overflow:visible;padding:0}
+  .jc,.jc-wide,.jc-full{flex:none;width:100%}
+  .jc-img,.jc-wide .jc-img,.jc-full .jc-img,.f-all .jc-wide .jc-img{aspect-ratio:4/5}
+  .jc-ov{padding:22px 22px 24px}
+  .jc-ov .jc-line{font-size:14.5px}
+  .wa{right:16px;bottom:16px;padding:14px}
+  .wa span{display:none}
+}
