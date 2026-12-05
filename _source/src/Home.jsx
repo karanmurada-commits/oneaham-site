@@ -111,7 +111,7 @@ function Hero({ onContact }) {
           <Lines as="h1" className="hero-h" inView={false} delay={0.4} lines={['A date with', 'the divine.']} />
         </div>
         <motion.div className="hero-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 1.2, ease }}>
-          <p>A pilgrimage tailored entirely to you: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. For one to four guests, by invitation, with the founder beside you throughout.</p>
+          <p>You have achieved what you set out to achieve. Now, a spiritual journey made for you alone: your sacred places, your teachers, your rites, your pace, and a private jet whenever you want one. For one to four guests, by invitation, with the founder beside you throughout.</p>
           <div className="hero-ctas">
             <a href="#journeys" className="btn light" onClick={toJ}>Explore the journeys</a>
             <button type="button" className="txt-link light" onClick={onContact}>Request an invitation</button>
@@ -138,7 +138,7 @@ function About() {
         <div className="about-r">
           <Fade><p className="lead">In the middle of it all, have you paused and wondered who you are? And what does this all mean?</p></Fade>
           <Fade delay={0.08}><p>India spent five thousand years on that question, and the places where it was lived are still standing and still in use. One Aham takes a very few people down those paths, privately and step by step, with every condition as close to perfect as this planet allows. We have no doctrine to sell. We create the conditions, and what rises in you is yours. You have known every luxury the world can sell. This is the one it cannot.</p></Fade>
-          <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is built for crowds: fixed itineraries, shared buses, the same queue for everyone. For those used to having every detail made for them, there has been nowhere to turn. One Aham is the bespoke alternative. We listen first, closely and in confidence, to what you are seeking and what you need around you. Then we shape a pilgrimage that exists for you alone.</p></Fade>
+          <Fade delay={0.12}><p>Spiritual travel in India has never been busier, and almost all of it is made for crowds. You were never meant to be one of them. You have built a life on the finest of everything, and your inner life deserves the same. One Aham is spirituality in its full depth, shaped around your being. We listen first, closely and in confidence, to what you are seeking. Then we create a pilgrimage that exists for you alone.</p></Fade>
         </div>
       </div>
       <div className="wrap">
