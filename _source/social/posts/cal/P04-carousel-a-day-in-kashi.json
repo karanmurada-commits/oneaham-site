@@ -1,0 +1,69 @@
+{
+"type": "carousel",
+"slug": "P04-a-day-in-kashi",
+"issue": "006",
+"series": "A Day Inside",
+"caption": "What does a day on a One Aham journey actually look like?\n\n3 am, the Mangala aarti at Kashi Vishwanath. Sunrise from your own boat. Breakfast on the terrace of a riverside house, taken whole. An hour with a Sanskrit scholar who answers your questions, not a syllabus. A private aarti at dusk. Dinner without phones.\n\nNothing is required of you. Everything is ready.\n\nSave this for the day you are ready to go.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel",
+"slides": [
+{
+"layout": "cover",
+"img": "kashi",
+"kicker": "A day inside",
+"title": "One day in Kashi. *Designed around you.*"
+},
+{
+"layout": "stat",
+"img": "ganga-dawn",
+"kicker": "Before the city wakes",
+"figure": "3:00",
+"title": "The Mangala aarti at Kashi Vishwanath, *by lamplight.*"
+},
+{
+"layout": "stat",
+"img": "ganga-sunrise-boat",
+"kicker": "First light",
+"figure": "5:30",
+"title": "Sunrise on the Ganga, *from your own boat.*"
+},
+{
+"layout": "stat",
+"img": "suite-marble",
+"kicker": "Morning",
+"figure": "8:00",
+"title": "Morning in a riverside house, *taken whole.*"
+},
+{
+"layout": "stat",
+"dark": true,
+"kicker": "Study",
+"figure": "11:00",
+"title": "An hour with a Sanskrit scholar. *Your questions, not a syllabus.*"
+},
+{
+"layout": "stat",
+"img": "incense",
+"kicker": "Afternoon",
+"figure": "16:00",
+"title": "The old lanes, walked with someone *born in them.*"
+},
+{
+"layout": "stat",
+"img": "aarti-lamp",
+"kicker": "Dusk",
+"figure": "18:30",
+"title": "A private aarti on the river, *lit for you alone.*"
+},
+{
+"layout": "stat",
+"dark": true,
+"kicker": "Night",
+"figure": "21:00",
+"title": "Dinner. No phones. *Nothing required of you.*"
+},
+{
+"layout": "cta",
+"img": "varanasi-night",
+"title": "Bespoke spiritual journeys *in India.*"
+}
+]
+}

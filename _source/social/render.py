@@ -27,6 +27,7 @@ import json, os, sys, subprocess, html, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 FONTS = HERE / 'fonts'
+FOOT = pathlib.Path('/home/claude/footage')
 GOLD, OCHRE, INK, PAPER = '#D6B07A', '#B4692B', '#15120F', '#F4EFE7'
 
 def img_src(p):
@@ -134,9 +135,9 @@ ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
 def slide_html(sl, spec, w, h, idx, total, reel=False, layer='all'):
     """layer: 'all' (carousel), 'bg' (reel background only), 'fg' (reel text, transparent)."""
     u = w / 1080; px = lambda n: f'{n*u:.1f}px'
-    L = sl.get('layout', 'text'); img = sl.get('img')
-    ondark = bool(img) or sl.get('dark') or L == 'cta'
-    tone = 'dark' if (sl.get('dark') or (L == 'cta' and not img)) else ('' if img else 'paper')
+    L = sl.get('layout', 'text'); img = sl.get('img'); vid = sl.get('video')
+    ondark = bool(img) or bool(vid) or sl.get('dark') or L == 'cta'
+    tone = 'dark' if (sl.get('dark') or (L == 'cta' and not img and not vid)) else ('' if (img or vid) else 'paper')
     cls = f"s {tone} {'ondark' if ondark else 'paper'}"
     rs = 1.12 if reel else 1.0
     show_bg, show_fg = layer in ('all', 'bg'), layer in ('all', 'fg')
@@ -147,6 +148,9 @@ def slide_html(sl, spec, w, h, idx, total, reel=False, layer='all'):
             full = L in ('quote', 'manifesto', 'cta', 'strike', 'list', 'stat')
             bg = f'<div class="bg" style="background-image:url({img_src(img)})"></div><div class="shade {"full" if full else ""}"></div>'
         bg += '<div class="grain"></div>'
+    if vid and layer == 'fg':
+        full = L in ('quote', 'manifesto', 'cta', 'strike', 'list', 'stat')
+        bg = f'<div class="shade {"full" if full else ""}"></div><div class="grain"></div><div class="frame"></div>'
     if not show_fg:
         return page(cls, bg, '', w, h, reel, layer)
 
@@ -237,10 +241,11 @@ def render(spec, out):
             stem = f"{spec['slug']}-{i+1:02d}"
             if reel:
                 bgp, fgp = out / f'_{stem}-bg.png', out / f'_{stem}-fg.png'
-                shoot(pg, slide_html(sl, spec, w, h, i, len(slides), True, 'bg'), tmp, bgp)
+                if not sl.get('video'):
+                    shoot(pg, slide_html(sl, spec, w, h, i, len(slides), True, 'bg'), tmp, bgp)
                 shoot(pg, slide_html(sl, spec, w, h, i, len(slides), True, 'fg'), tmp, fgp, transparent=True)
-                prev = out / f'{stem}.png'
-                shoot(pg, slide_html(sl, spec, w, h, i, len(slides), True, 'all'), tmp, prev)
+                if not sl.get('video'):
+                    shoot(pg, slide_html(sl, spec, w, h, i, len(slides), True, 'all'), tmp, out / f'{stem}.png')
                 files.append((bgp, fgp, sl))
             else:
                 f = out / f'{stem}.png'
@@ -252,11 +257,22 @@ def render(spec, out):
     fps, xf, parts = 30, 0.6, []
     for i, (bgp, fgp, sl) in enumerate(files):
         d = sl.get('secs', 2.8); n = int(d * fps); clip = out / f'_c{i}.mp4'
-        z = "min(1+0.0011*on,1.08)" if i % 2 == 0 else "max(1.08-0.0011*on,1.0)"
-        fc = (f"[0:v]scale=2160:-1,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={w}x{h}:fps={fps}[b];"
-              f"[1:v]format=rgba,fade=t=in:st=0.25:d=0.7:alpha=1[f];[b][f]overlay=0:0:format=auto,format=yuv420p")
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-t', str(d), '-i', str(bgp), '-loop', '1', '-t', str(d), '-i', str(fgp),
-                        '-filter_complex', fc, '-t', str(d), '-r', str(fps), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', str(clip)], check=True)
+        fade = f"[1:v]format=rgba,fade=t=in:st={sl.get('tin',0.3)}:d=0.7:alpha=1[f]"
+        if sl.get('video'):
+            v = sl['video']; src = v['src'] if os.path.isabs(v['src']) else str(FOOT / v['src'])
+            pre = f"crop={v['crop']}," if v.get('crop') else ''
+            sp = v.get('speed', 1.0)
+            zoom = "scale=1188:2112,crop=1080:1920:(iw-1080)/2:(ih-1920)/2," if v.get('punch') else ''
+            fc = (f"[0:v]{pre}setpts=PTS/{sp},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zoom}"
+                  f"eq=contrast=1.06:saturation=1.08:gamma=0.97,fps={fps},format=yuv420p[b];{fade};[b][f]overlay=0:0:format=auto,format=yuv420p")
+            inputs = ['-ss', str(v.get('ss', 0)), '-t', str(d * sp + 0.5), '-i', src, '-loop', '1', '-t', str(d), '-i', str(fgp)]
+        else:
+            z = "min(1+0.0011*on,1.08)" if i % 2 == 0 else "max(1.08-0.0011*on,1.0)"
+            fc = (f"[0:v]scale=2160:-1,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={w}x{h}:fps={fps}[b];"
+                  f"{fade};[b][f]overlay=0:0:format=auto,format=yuv420p")
+            inputs = ['-loop', '1', '-t', str(d), '-i', str(bgp), '-loop', '1', '-t', str(d), '-i', str(fgp)]
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', fc, '-an', '-t', str(d), '-r', str(fps),
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', str(clip)], check=True)
         parts.append((clip, d))
     cur, curd = parts[0]
     for i, (clip, d) in enumerate(parts[1:], 1):
@@ -265,7 +281,21 @@ def render(spec, out):
                         f'[0:v][1:v]xfade=transition=fade:duration={xf}:offset={curd - xf:.2f},format=yuv420p',
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', str(nxt)], check=True)
         cur, curd = nxt, curd + d - xf
-    final = out / f"{spec['slug']}.mp4"; os.replace(cur, final)
+    final = out / f"{spec['slug']}.mp4"
+    a = spec.get('audio')
+    if a:
+        asrc = a['src'] if os.path.isabs(a['src']) else str(FOOT / a['src'])
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(cur), '-ss', str(a.get('ss', 0)), '-i', asrc, '-filter_complex',
+                        f"[1:a]volume={a.get('vol',0.9)},afade=t=in:d=0.8,afade=t=out:st={curd-1.6:.2f}:d=1.6[a]", '-map', '0:v', '-map', '[a]',
+                        '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', str(final)], check=True)
+    else:
+        os.replace(cur, final)
+    t = 0.0
+    for i, (bgp, fgp, sl) in enumerate(files):
+        p = out / f"{spec['slug']}-{i+1:02d}.png"
+        if not p.exists():
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{t + 1.4:.2f}', '-i', str(final), '-frames:v', '1', str(p)], check=True)
+        t += sl.get('secs', 2.8) - xf
     for f in list(out.glob('_*.mp4')) + list(out.glob('_*.png')): f.unlink()
     return [final]
 

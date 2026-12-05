@@ -1,0 +1,61 @@
+{
+"type": "reel",
+"slug": "P10-himalaya-privately",
+"issue": "010",
+"series": "Experiences",
+"caption": "A helicopter at dawn. A monastery as the monks begin to chant. Prayer flags above the snowline. A rock to sit on, and nowhere else to be.\n\nYour own Himalaya, for a week.\n\nWhere in the mountains would you go first?\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #himalaya #ladakh #spiti #monastery #helicopter #spiritualjourney #bespoketravel #quietluxury #india",
+"slides": [
+{
+"layout": "cover",
+"video": {
+"src": "px-38246027.mp4",
+"ss": 2
+},
+"kicker": "The Himalaya",
+"title": "Your own Himalaya. *For a week.*",
+"secs": 3.2,
+"tin": 0.1
+},
+{
+"layout": "image",
+"img": "heli-snow",
+"title": "A helicopter *at dawn.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "key-monastery",
+"title": "A monastery, as the monks *begin to chant.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"img": "flags-snow",
+"title": "Prayer flags *above the snowline.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"video": {
+"src": "px-38497974.mp4",
+"ss": 5
+},
+"title": "Nowhere else *to be.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"img": "peak-sit",
+"title": "The quiet you came for *was always here.*",
+"secs": 3.2
+},
+{
+"layout": "cta",
+"video": {
+"src": "px-38246027.mp4",
+"ss": 12
+},
+"secs": 3.2
+}
+]
+}

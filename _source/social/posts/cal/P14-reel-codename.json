@@ -1,0 +1,52 @@
+{
+"type": "reel",
+"slug": "P14-your-codename",
+"issue": "014",
+"series": "Discretion",
+"caption": "Your journey begins with a codename.\n\nNo guest lists. No photographs. A house taken whole. A close-protection officer, if you wish. A private jet, whenever you want one.\n\nThe world knows your name. Here, no one will.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #quietluxury #privacy #privatejet #bespoketravel #spiritualjourney #india #luxurytravel",
+"slides": [
+{
+"layout": "cover",
+"video": {
+"src": "px-35168475.mp4",
+"ss": 0
+},
+"kicker": "Discretion",
+"title": "Your journey begins *with a codename.*",
+"secs": 3.0,
+"tin": 0.1
+},
+{
+"layout": "image",
+"img": "jet-tan",
+"title": "No guest lists. *No photographs.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "palace-door",
+"title": "A house *taken whole.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"img": "estate-night",
+"title": "A close-protection officer, *if you wish.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35622767.mp4",
+"ss": 3
+},
+"title": "The world knows your name. *Here, no one will.*",
+"secs": 3.4
+},
+{
+"layout": "cta",
+"img": "jal-mahal",
+"secs": 3.2
+}
+]
+}

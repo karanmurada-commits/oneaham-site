@@ -1,0 +1,60 @@
+{
+"type": "carousel",
+"slug": "P11-six-rites",
+"issue": "011",
+"series": "Rites and Wisdom",
+"caption": "Six ancient rites, explained. Save this.\n\nThe Ganga aarti. The Rudrabhishek. The havan. The sankalpa. A Vedic birth chart reading. Mauna, a day of silence.\n\nOn a One Aham journey, each one is performed for you alone, by priests and teachers who have kept these traditions for generations.\n\nWhich would you choose first?\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel #rudrabhishek #havan #vedic",
+"slides": [
+{
+"layout": "cover",
+"img": "aarti-lamp",
+"kicker": "Rites and wisdom",
+"title": "Six ancient rites. *Performed for you alone.*"
+},
+{
+"layout": "image",
+"img": "aarti-priest2",
+"kicker": "I. Ganga aarti",
+"title": "An offering of fire *to the river.*",
+"body": "Brass lamps circled by priests at dusk. On a private journey, lit on your own boat or ghat."
+},
+{
+"layout": "image",
+"img": "diyas",
+"kicker": "II. Rudrabhishek",
+"title": "The bathing of *the Shiva linga.*",
+"body": "Milk, honey, water and bilva leaves are offered while priests chant the Rudram."
+},
+{
+"layout": "image",
+"img": "incense",
+"kicker": "III. Havan",
+"title": "The rite of *sacred fire.*",
+"body": "Ghee and grain offered into the flames with Vedic mantras. Among the oldest rites still practised."
+},
+{
+"layout": "text",
+"kicker": "IV. Sankalpa",
+"title": "The intention, *spoken aloud.*",
+"body": "Before any rite, the priest speaks your name, your lineage and your intention. It is what makes the ritual yours."
+},
+{
+"layout": "image",
+"img": "hampi-portal",
+"kicker": "V. Jyotish",
+"title": "Your birth chart, *read in confidence.*",
+"body": "A Vedic astrologer reads the chart cast for the moment of your birth. Private, unhurried, never recorded."
+},
+{
+"layout": "image",
+"img": "peak-sit",
+"kicker": "VI. Mauna",
+"title": "A day of *silence.*",
+"body": "No speech. No screens. Practised by seekers for millennia, and the hardest rite on this list."
+},
+{
+"layout": "cta",
+"img": "golden-temple-night"
+}
+]
+}

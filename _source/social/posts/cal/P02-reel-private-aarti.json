@@ -1,0 +1,75 @@
+{
+"type": "reel",
+"slug": "P02-private-aarti",
+"issue": "005",
+"series": "Experiences",
+"caption": "Every evening, thousands crowd the steps of Kashi for the Ganga aarti.\n\nOr the lamps can be lit for you alone. On your own boat, at your own hour, with your name spoken in the sankalpa.\n\nA private aarti on the Ganga is one of the first things we arrange on a Kashi journey.\n\nWho would you bring?\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel #gangaaarti",
+"slides": [
+{
+"layout": "image",
+"video": {
+"src": "px-35680958.mp4",
+"ss": 0.5
+},
+"title": "Every evening, thousands crowd the steps for *the Ganga aarti.*",
+"secs": 3.0,
+"tin": 0.1
+},
+{
+"layout": "image",
+"video": {
+"src": "px-39594628.mp4",
+"ss": 1
+},
+"title": "Or the lamps can be lit *for you alone.*",
+"secs": 3.0
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35807688.mp4",
+"ss": 0
+},
+"title": "On your own boat. *At your own hour.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35211600.mp4",
+"ss": 1
+},
+"title": "Your name spoken *in the sankalpa.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"video": {
+"src": "varanasi.mp4",
+"ss": 9.9,
+"crop": "624:1110:48:0"
+},
+"title": "The river receives *your offering.*",
+"secs": 2.2
+},
+{
+"layout": "cover",
+"video": {
+"src": "varanasi.mp4",
+"ss": 5,
+"crop": "624:1110:48:0"
+},
+"kicker": "One Aham",
+"title": "A private aarti on the Ganga. *Arranged for one.*",
+"secs": 3.4
+},
+{
+"layout": "cta",
+"video": {
+"src": "px-34960609.mp4",
+"ss": 2
+},
+"secs": 3.2
+}
+]
+}

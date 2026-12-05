@@ -1,0 +1,66 @@
+{
+"type": "reel",
+"slug": "P12-the-gift",
+"issue": "012",
+"series": "Experiences",
+"caption": "For the parent who gave you everything.\n\nTake them to Kashi. A private aarti on the Ganga, in their name. The pilgrimage they always spoke of, and never made.\n\nThe gift for someone who has everything is not a thing.\n\nSend this to the person you would take.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel #gift",
+"slides": [
+{
+"layout": "cover",
+"video": {
+"src": "px-35807688.mp4",
+"ss": 1
+},
+"kicker": "The gift",
+"title": "For the parent who gave you *everything.*",
+"secs": 3.2,
+"tin": 0.1
+},
+{
+"layout": "image",
+"video": {
+"src": "varanasi.mp4",
+"ss": 18.1,
+"crop": "624:1110:48:0"
+},
+"title": "Take them *to Kashi.*",
+"secs": 2.6
+},
+{
+"layout": "image",
+"video": {
+"src": "px-39594628.mp4",
+"ss": 6
+},
+"title": "A private aarti on the Ganga, *in their name.*",
+"secs": 3.0
+},
+{
+"layout": "image",
+"video": {
+"src": "varanasi.mp4",
+"ss": 9.7,
+"crop": "624:1110:48:0"
+},
+"title": "The pilgrimage they always spoke of, *and never made.*",
+"secs": 2.4
+},
+{
+"layout": "image",
+"video": {
+"src": "px-40565709.mp4",
+"ss": 1
+},
+"title": "The gift for someone who has everything *is not a thing.*",
+"secs": 3.2
+},
+{
+"layout": "cta",
+"video": {
+"src": "px-34765509.mp4",
+"ss": 4
+},
+"secs": 3.2
+}
+]
+}

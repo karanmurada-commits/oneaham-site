@@ -1,0 +1,57 @@
+{
+"type": "carousel",
+"slug": "P09-new-status-symbols",
+"issue": "009",
+"series": "The New Luxury",
+"caption": "The old status symbols could be photographed.\n\nThe yacht. The watch. The island. The table nobody can book.\n\nThe new ones cannot. A week without your phone. A teacher who knows your name. Your birth chart, read in confidence. Sunrise on the Ganga from your own boat.\n\nWhich one would you choose? Tell us below.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel #newluxury",
+"slides": [
+{
+"layout": "cover",
+"img": "jal-mahal",
+"kicker": "The new luxury",
+"title": "The new status symbol *cannot be photographed.*"
+},
+{
+"layout": "strike",
+"kicker": "The old ones",
+"items": [
+"The yacht.",
+"The watch.",
+"The island.",
+"The table nobody can book."
+],
+"title": "All of it, *easy to show.*"
+},
+{
+"layout": "list",
+"img": "peak-sit",
+"kicker": "The new ones",
+"items": [
+"A week without your phone",
+"A teacher who knows your name",
+"Your birth chart, read in confidence",
+"Sunrise on the Ganga, from your own boat",
+"A Himalayan shrine at the quiet hour",
+"Nothing to post about it"
+]
+},
+{
+"layout": "text",
+"dark": true,
+"kicker": "Why now",
+"title": "When everything can be bought, *only attention is rare.*",
+"body": "The people who have it all are spending on the one thing they cannot hurry: an inner life."
+},
+{
+"layout": "quote",
+"img": "ganga-diyas",
+"quote": "Which one would *you choose?*",
+"by": "Tell us in the comments",
+"qsize": 90
+},
+{
+"layout": "cta",
+"img": "palace-door"
+}
+]
+}

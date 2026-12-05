@@ -1,0 +1,76 @@
+{
+"type": "reel",
+"slug": "P08-kashi-at-3am",
+"issue": "008",
+"series": "Experiences",
+"caption": "Most visitors to Kashi never see this hour.\n\n3 am. The bells of the Mangala aarti. Mist on the Ganga. A city older than history, before it wakes.\n\nThis is where a One Aham journey in Kashi begins.\n\nWould you wake for this?\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel",
+"slides": [
+{
+"layout": "cover",
+"video": {
+"src": "varanasi.mp4",
+"ss": 0.2,
+"crop": "624:1110:48:0"
+},
+"kicker": "Kashi",
+"title": "Most visitors never see *this hour.*",
+"secs": 3.2,
+"tin": 0.1
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35572992.mp4",
+"ss": 0
+},
+"title": "3 am. *Mist on the Ganga.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35211600.mp4",
+"ss": 3
+},
+"title": "The bells of the *Mangala aarti.*",
+"secs": 2.4
+},
+{
+"layout": "image",
+"video": {
+"src": "px-35601122.mp4",
+"ss": 3
+},
+"title": "Dawn, from *your own boat.*",
+"secs": 2.8
+},
+{
+"layout": "image",
+"video": {
+"src": "varanasi.mp4",
+"ss": 16.1,
+"crop": "624:1110:48:0"
+},
+"title": "No hurry. *Nothing to prove.*",
+"secs": 2.4
+},
+{
+"layout": "image",
+"video": {
+"src": "px-34765501.mp4",
+"ss": 0.5
+},
+"title": "Most people see Kashi. *Few are alone with it.*",
+"secs": 3.4
+},
+{
+"layout": "cta",
+"video": {
+"src": "varanasi.mp4",
+"ss": 7,
+"crop": "624:1110:48:0"
+},
+"secs": 3.2
+}
+]
+}

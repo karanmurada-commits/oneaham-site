@@ -1,0 +1,61 @@
+{
+"type": "carousel",
+"slug": "P13-who-is-it-for",
+"issue": "013",
+"series": "Who We Design For",
+"caption": "Five people we design journeys for.\n\nThe founder, after the exit. The child who wants to take their mother to Kashi. The couple, after twenty years. The one who has lost someone and wants to mark it rightly. The one who simply wants silence.\n\nWhich one are you? Or send this to the one you know.\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel",
+"slides": [
+{
+"layout": "cover",
+"img": "jaisalmer-window",
+"kicker": "Who we design for",
+"title": "Five people. *One question.*"
+},
+{
+"layout": "image",
+"img": "jet-suite",
+"kicker": "I",
+"title": "The founder, *after the exit.*",
+"body": "Everything you built still stands. And on quiet evenings, a question remains."
+},
+{
+"layout": "image",
+"img": "ganga-bath",
+"kicker": "II",
+"title": "The child who wants to take their mother *to Kashi.*",
+"body": "The pilgrimage she always spoke of, made in comfort and in her name."
+},
+{
+"layout": "image",
+"img": "diyas",
+"kicker": "III",
+"title": "The couple, *after twenty years.*",
+"body": "A rite to mark what you have built together, and a week to remember why."
+},
+{
+"layout": "image",
+"img": "ganga-diyas",
+"kicker": "IV",
+"title": "The one who has lost someone, *and wants to mark it rightly.*",
+"body": "The ancient rites for those who have gone, performed with care on the banks of the Ganga."
+},
+{
+"layout": "image",
+"img": "peak-sit",
+"kicker": "V",
+"title": "The one who simply *wants silence.*",
+"body": "No agenda. No crowd. A mountain, a teacher if you wish, and time."
+},
+{
+"layout": "quote",
+"dark": true,
+"quote": "Which one *are you?*",
+"by": "Or send this to the one you know",
+"qsize": 96
+},
+{
+"layout": "cta",
+"img": "hampi-portal"
+}
+]
+}

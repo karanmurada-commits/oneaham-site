@@ -1,0 +1,60 @@
+{
+"type": "carousel",
+"slug": "P06-char-dham-by-air",
+"issue": "007",
+"series": "Experiences",
+"caption": "For centuries, the Char Dham yatra took months on foot.\n\nYamunotri. Gangotri. Kedarnath. Badrinath. Four of the holiest shrines in the Himalaya, now possible in five days by private helicopter, with rooms held near each temple, special pujas booked through the temple committees, and a pandit who travels with you.\n\nThe shrines are closed for winter and reopen in spring. We are now designing journeys for the 2027 season.\n\nWould you walk it, or fly?\n\nOne Aham. Bespoke spiritual journeys in India. By invitation. oneaham.com\n\n#OneAham #chardham #kedarnath #badrinath #helicopter #himalaya #pilgrimage #spiritualjourney #bespoketravel #uttarakhand",
+"slides": [
+{
+"layout": "cover",
+"img": "dhams",
+"kicker": "Char Dham, by air",
+"title": "Four of the holiest shrines in the Himalaya. *Five days.*"
+},
+{
+"layout": "text",
+"kicker": "The pilgrimage",
+"title": "Yamunotri. Gangotri. Kedarnath. *Badrinath.*",
+"body": "For centuries the Char Dham yatra took months on foot, and many still walk it. The shrines open in spring and close for winter around Diwali."
+},
+{
+"layout": "image",
+"img": "heli-snow",
+"kicker": "Above the clouds",
+"title": "A private helicopter, *to the door of Kedarnath.*",
+"body": "Kedarnath stands at about 3,583 metres. By air, it is a short flight from the valley."
+},
+{
+"layout": "list",
+"img": "kedarnath",
+"kicker": "What we arrange",
+"items": [
+"A private helicopter between shrines",
+"Rooms held near each temple",
+"Special pujas, booked with the temple committees",
+"A pandit who travels with you",
+"A doctor and oxygen, at altitude",
+"Time to sit, after the darshan"
+]
+},
+{
+"layout": "quote",
+"dark": true,
+"quote": "The mountain does not ask how you arrived. *Only that you came.*",
+"by": "One Aham",
+"qsize": 74
+},
+{
+"layout": "stat",
+"img": "heli-clouds",
+"kicker": "The shrines reopen in spring",
+"figure": "2027",
+"title": "journeys, *now being designed.*",
+"body": "The rooms closest to each temple are held early."
+},
+{
+"layout": "cta",
+"img": "flags-snow"
+}
+]
+}

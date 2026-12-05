@@ -1,0 +1,54 @@
+{
+"type": "carousel",
+"slug": "P15-how-to-be-invited",
+"issue": "015",
+"series": "The Invitation",
+"caption": "Twelve journeys a year. Here is how to be invited.\n\nIt begins with a confidential conversation with our founder, Mrinalini Singh, about what you may be looking for. Then the journey is designed for you alone. Then you simply arrive.\n\nJourneys for 2027 are being designed now.\n\nWrite to us on WhatsApp at +91 87000 95400, or have your office write.\n\nOne Aham. Bespoke spiritual journeys in India. oneaham.com\n\n#OneAham #bespoketravel #spiritualjourney #quietluxury #india #varanasi #kashi #himalaya #pilgrimage #luxurytravel",
+"slides": [
+{
+"layout": "cover",
+"img": "cover",
+"kicker": "The invitation",
+"title": "Twelve journeys a year. *How to be invited.*"
+},
+{
+"layout": "text",
+"kicker": "I. The conversation",
+"title": "A confidential chat *with the founder.*",
+"body": "What kind of inner exploration are you looking for? Sometimes all the wrong reasons are the right ones for taking the inner plunge."
+},
+{
+"layout": "image",
+"img": "diskit",
+"kicker": "II. The design",
+"title": "A journey made *for you alone.*",
+"body": "Your sacred places, your teachers, your rites and your pace, shaped around what you shared."
+},
+{
+"layout": "image",
+"img": "ganga-sunrise-boat",
+"kicker": "III. The journey",
+"title": "Your only task *is to arrive.*",
+"body": "Every moment is prepared. You let go, and let it hold you."
+},
+{
+"layout": "stat",
+"dark": true,
+"kicker": "Now designing",
+"figure": "2027",
+"title": "journeys. *Twelve in all.*",
+"body": "When the year is full, we wait."
+},
+{
+"layout": "text",
+"dark": true,
+"kicker": "Begin",
+"title": "Write to us. *Or have your office write.*",
+"body": "WhatsApp +91 87000 95400. oneaham.com"
+},
+{
+"layout": "cta",
+"img": "aarti-fire"
+}
+]
+}
