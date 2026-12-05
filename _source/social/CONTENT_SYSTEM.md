@@ -8,6 +8,15 @@ Bespoke spiritual journeys in India for people who can buy anything, except the 
 ## The tension that makes it travel (use it, never cheapen it)
 The world's richest people are spending six figures, flying private, to sit in silence at an ashram. That contrast is the hook: outsiders argue about it in the comments, insiders save it. We never mock the guest and never mock the faith. We hold the question open: "Is it spirituality, or the last luxury?" and answer with depth.
 
+## Audience psychology (research, December 2026)
+- UHNW people show luxury inconspicuously: subtle cues, experiences, not logos. Never show money, brands or excess on screen; let the price be a fact in text, never a flex in the image.
+- Insiderdom wins: content should feel like access to something rare ("managed mystery"). Show the door slightly open, never the room.
+- Control over time and agenda is their deepest satisfaction. Speak to unhurried time, choice, and nothing required.
+- Their stated pain: money buys comfort, not inner peace. Speak to the search, never to their wealth.
+- Comments come from the curious; saves and DMs come from the buyers. Optimise for saves and sends, accept debate in comments.
+- Accuracy is a luxury signal. Example: Steve Jobs never met Neem Karoli Baba; he arrived in 1974, months after Maharaj-ji died in September 1973. Say it correctly; competitors get it wrong.
+- Kainchi Dham drew about 2.4 million visitors in six months (ThePrint, 2026). The crowd is the strongest argument for the private way.
+
 ## Six content pillars (rotate)
 1. The new luxury (controversy hooks): "$100,000 to sit in silence", "What billionaires ask concierges for now", "Why founders are booking ashrams, not yachts".
 2. Inside a bespoke journey (process, exclusivity): the codename, the house taken whole, the 3 am aarti, the protection officer, "what we say no to".
@@ -41,10 +50,10 @@ Paper #F4EFE7, ink #15120F, ochre #B4692B. Bodoni Moda headlines (italic for the
 ## 30-day calendar (day: format, pillar, working title)
 1 C, 1: They pay $100,000 to sit in silence in India (done: 001)
 2 R, 1: The last luxury (done: 002)
-3 C, 4: Steve Jobs went to a Himalayan ashram in 1974. Here is what he was looking for
+3 C, 4: Steve Jobs flew to India in 1974 to meet a saint. He arrived too late. What he found instead
 4 R, 2: Your codename for the week
-5 C, 3: Kainchi Dham, privately
-6 R, 1: What billionaires ask their concierge for now
+5 C, 3: 2.4 million people in six months. How to stand in Kainchi Dham when no one is there
+6 R, 1: Money buys comfort. Not peace. (a founder's quiet admission, no faces)
 7 C, 5: The 3 am aarti in Kashi, explained
 8 R, 3: Char Dham in a day, by private helicopter
 9 C, 2: What $100,000 does not buy
